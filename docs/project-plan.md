@@ -6,59 +6,40 @@ Source research has started. This plan outlines the remaining work. Responsibili
 
 | Order | Milestone | Tentative lead | Completion condition |
 | --- | --- | --- | --- |
-| 1 | Scope agreed | Nick + team | Program, catalog edition, source boundaries, data fields, and evaluation rules are documented |
-| 2 | Corpus ready | Nick + Kayetan | Shared source text and processed passages are reproducible and retain source context |
-| 3 | Retrieval ready | Kayetan | TF-IDF and BM25 rank the same passages through a shared result format |
-| 4 | Interface ready | Yoyo | Streamlit displays ranked passages with official links, headings, and catalog-year context |
-| 5 | Evaluation complete | Everyone | Approximately 25-30 questions have relevance judgments, ranking metrics, and a passage-support review |
-| 6 | Submission ready | Everyone | Setup instructions, documentation, presentation, and submission links are complete |
-
-Nick will focus on source collection and organization. Kayetan will handle preprocessing, indexing, and retrieval. Yoyo will handle interface development and integration.
+| 1 | Scope agreed | Nick + team | Program, catalog year, sources, data fields, and evaluation rules agreed |
+| 2 | Corpus ready | Nick + Kayetan | Reproducible source text and passages with source metadata |
+| 3 | Retrieval ready | Kayetan | Both rankers use the same passages and result format |
+| 4 | Interface ready | Yoyo | Ranked passages display official links, headings, and catalog years |
+| 5 | Evaluation complete | Everyone | About 25–30 judged questions, ranking metrics, and passage-support checks |
+| 6 | Submission ready | Everyone | Setup, documentation, presentation, and submission links complete |
 
 ## Planned workflow
 
-We will select official sources and collect verified text in a shared dataset.
-
-We will clean the text, create passages, and build TF-IDF and BM25 indexes over the same collection.
-
-The interface will accept student questions and display ranked passages with citations. Generated answers are an optional extension.
+Collect verified text from official sources, clean it, and create passages for TF-IDF and BM25 indexing. The interface will display ranked passages with citations. Generated answers are optional.
 
 ## Scope
 
-Our core scope covers undergraduate Computer Science degree requirements, related course information, selected Academic Catalog pages, and relevant public university policies.
+Cover any undergrad CS requirements, related coursework, and appropriate pages from the catalog and policies. We propose a focus on the Grainger Computer Science BS and its 2026-2027 catalog.
 
-Initial source research focuses on Grainger Computer Science BS and the 2026-2027 catalog. The team still needs to confirm this choice.
+For now, defer all other broader-degree work, such as Course Explorer, personal audits, or generated summaries until the core workflow and evaluation work.
 
-We will defer broader degree coverage, Course Explorer integration, personalized degree audits, and generated summaries until the core workflow and evaluation function.
+Also, identify what is the first source and section in the review as pending, optional, or excluded from the sources.
 
 ## Shared data format
 
-Before connecting the components, we will agree on:
+Agree on the document and passage identifiers, source URL, title, heading, passage content, catalog year, and collection date.
 
-- Document ID
-- Passage ID
-- Source URL
-- Document title
-- Heading context
-- Passage text
-- Catalog year
-- Collection date
+Maintain tables, footnotes, course options, and exceptions. Ensure programs and catalog years are separate also mark years that are unknown.
 
-We will preserve relevant tables, footnotes, course alternatives, and exceptions.
-
-We will keep different degree programs and catalog editions separate. Unknown years will stay explicitly labeled as unknown.
+Completed, when the workflow has been recorded, consistency is established, and any missing or duplicated sources have been identified.
 
 ## Evaluation plan
 
-We will prepare approximately 25-30 representative questions with IDs and program/year context where needed.
-
-Both rankers will use the same corpus, passages, questions, and judgment rules. We will record preprocessing settings, ranking parameters, corpus versions, and tie handling.
+Draft around 25–30 questions along with the question IDs and context regarding relevant program/year. Use the same corpus, passages, questions and judgment rules for both rankers.
 
 ### Relevance judgments
 
-We will label passages as relevant (1) or nonrelevant (0). Missing judgments will stay unjudged.
-
-We will judge both systems’ top-five results and enough additional results to establish the first relevant passage within the reported ranking depth.
+Label passages relevant (1) or nonrelevant (0). Also leave missing judgments unjudged. And judge both rankers’ top five results and additional results needed to locate the first relevant passage within the reported depth.
 
 ### Precision@5
 
@@ -84,30 +65,22 @@ We will separately check whether displayed passages support the requested inform
 
 ### Evaluation controls
 
-Before scoring, we will agree on how to handle duplicate results, multiple relevant passages, ambiguous questions, and questions outside the collection.
+Before scoring, decide in advance on how to handle duplicate questions, several relevant passages, ambiguous questions, and questions that aren't addressed in the passage.
 
-We will keep tuning questions separate from the final evaluation set and finalize the protocol before comparing results.
+Then separate the tuning and evaluation questions and finalise the protocol. Evaluation will happen. However, the results of evaluation will not be presented.
 
-These rules describe planned evaluation. We have not reported measured results.
+## Submission
 
-## Progress updates and submission
+Each member contributes documentation and presentation material. Include measured results, limitations, reproduction instructions, and final submission links.
 
-We will combine team updates into a progress report on textdata.org using the #progress tag.
+## Open decisions
 
-Each member will contribute documentation and presentation material for their work. We will add measured results, limitations, reproduction instructions, and final submission links as the project develops.
-
-## Resolve before implementation
-
-| Decision | Current status | Owner |
+| Decision | Status | Owner |
 | --- | --- | --- |
-| Exact undergraduate CS degree program covered | Open; do not assume CS, CS + X, and Math & CS share requirements | All |
-| Catalog year(s) and handling of unknown years | Open | All |
-| Initial source list and corpus size | Open; keep the collection small | Nick + team |
-| Passage boundaries and common data/result fields | Open | Nick + Kayetan + Yoyo |
-| Relevance, evidence support, duplicate, and MRR-depth rules | Proposed in project-plan.md; team review pending | All |
-| Python version | Proposed: 3.12; not yet confirmed | All |
-| Dependencies and versions | Deferred to implementation | All |
-| Course deadlines and milestone dates | Open | Nick |
-| Repository visibility and instructor access for submission | Proposed: private initially; submission access pending | Nick |
-| Kayetan and Yoyo's GitHub usernames | Not provided; invitations not sent | Nick |
-| Software license | Not selected | All |
+| CS program | Confirm degree coverage | All |
+| Catalog years | Confirm editions and unknown-year handling | All |
+| Corpus | Confirm sources and collection size | Nick + team |
+| Data format | Confirm passage boundaries and shared fields | All |
+| Evaluation rules | Proposed above; team review pending | All |
+| Dependencies | Declare scikit-learn and bm25s; agree on versions | All |
+| Dates | Confirm deadlines and milestones | Nick |
