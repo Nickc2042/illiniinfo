@@ -6,11 +6,9 @@ A CS 410 information retrieval project at the University of Illinois Urbana-Cham
 
 ## Status
 
-Sources, source sections, evaluation templates, and the project code are here. Preprocessing, TF-IDF and BM25 search, and the Streamlit interface have been included.
+The application loads collected JSON or JSONL documents, prepares passages, builds TF-IDF and BM25 indexes, and displays ranked passages with citations. Indexes are reused while the file contents stay the same.
 
-Nevertheless, live search is not yet working. First of all, we don't have our collected data in the system. Moreover, application startup does not load any data or build retrieval indexes.
-
-There is also an example preview interface which appears only when the retrieval module is absent. However, once the retrieval module is present and its dependencies are installed, the interface enables search even without initialized indexes. As a result, searches return no results.
+The repository currently contains source inventories and evaluation templates. Supply the collected text using the [corpus format](src/illiniinfo/README.md#corpus-file). Until the corpus file is available, the interface displays labeled examples with search disabled. Empty or invalid files display an error.
 
 ## Goal
 
@@ -72,11 +70,13 @@ source .venv/bin/activate
 Install dependencies and start the interface:
 
 ```bash
-python -m pip install -r requirements-ui.txt scikit-learn bm25s
+python -m pip install -r requirements-ui.txt
 python -m streamlit run src/illiniinfo/app.py
 ```
 
-Open the local URL printed in the terminal. Live search currently returns no results because startup does not load data or initialize indexes.
+Put the collected documents in `data/documents.jsonl`, or set `ILLINIINFO_CORPUS_PATH` to a JSON or JSONL file before starting Streamlit. Relative paths are resolved from the repository root. See the [corpus format and data handoff](src/illiniinfo/README.md#corpus-file) for the required fields and a complete record example.
+
+Open the local URL printed in the terminal. Startup initializes both rankers using the same corpus. Changing the corpus file reloads the indexes on the next interaction and clears results from the previous version.
 
 Run the tests:
 
@@ -84,7 +84,7 @@ Run the tests:
 python -m unittest discover -s tests -v
 ```
 
-Open the local URL printed by Streamlit. The preview works before a passage index is available. See the [interface and retrieval handoff](src/illiniinfo/README.md) for the proposed search function and result fields. To run the [interface tests](tests/README.md), use `python -m unittest discover -s tests`.
+The tests include file-to-interface searches with both real rankers, corpus validation, reloads, independent indexes, and the existing retrieval and interface checks. Ranking quality still requires collected documents and manual relevance judgments.
 
 ## Submission links
 

@@ -1,13 +1,15 @@
 import sys
 import unittest
 from pathlib import Path
-from types import ModuleType
-from unittest.mock import Mock
+from tempfile import TemporaryDirectory
+from unittest.mock import Mock, patch
 
 from streamlit.testing.v1 import AppTest
 
 
 APP = Path(__file__).resolve().parents[1] / "src" / "illiniinfo" / "app.py"
+if str(APP.parents[1]) not in sys.path:
+    sys.path.insert(0, str(APP.parents[1]))
 ROWS = [
     {
         "passage_id": "course-p2",
@@ -29,16 +31,12 @@ ROWS = [
 
 class InterfaceTests(unittest.TestCase):
     def start(self, search=None):
-        name = "illiniinfo.retrieval"
-        if name in sys.modules:
-            self.addCleanup(sys.modules.__setitem__, name, sys.modules[name])
-        else:
-            self.addCleanup(sys.modules.pop, name, None)
-        module = None
-        if search is not None:
-            module = ModuleType(name)
-            module.search = search
-        sys.modules[name] = module
+        directory = TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        path = Path(directory.name) / "documents.jsonl"
+        path.write_text("[]", encoding="utf-8")
+        self.enterContext(patch("illiniinfo.interface_backend.corpus_path", return_value=path))
+        self.enterContext(patch("illiniinfo.interface_backend.load_search", return_value=search))
         app = AppTest.from_file(str(APP)).run()
         self.assertFalse(app.exception)
         return app

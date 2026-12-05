@@ -1,5 +1,6 @@
 """Streamlit entry point for IlliniInfo passage search."""
 
+import hashlib
 import logging
 import re
 import sys
@@ -15,6 +16,7 @@ if SRC not in sys.path:
 
 from illiniinfo.interface_backend import (
     PREVIEW_QUERY,
+    corpus_path,
     load_search,
     normalize_results,
     preview_results,
@@ -24,6 +26,7 @@ from illiniinfo.interface_backend import (
 LOGGER = logging.getLogger(__name__)
 METHODS = {"TF-IDF": "tfidf", "BM25": "bm25"}
 RESULT_KEY = "illiniinfo_last_search"
+CORPUS_KEY = "illiniinfo_corpus_version"
 
 
 def label(text):
@@ -55,7 +58,20 @@ def main():
     st.title("IlliniInfo")
     st.write("Search UIUC undergraduate Computer Science requirements and course information.")
     try:
-        search = load_search()
+        path = corpus_path()
+        try:
+            data = path.read_bytes()
+        except FileNotFoundError:
+            data = None
+        version = hashlib.sha256(data).hexdigest() if data is not None else None
+        if st.session_state.get(CORPUS_KEY) != version:
+            st.session_state.pop(RESULT_KEY, None)
+            st.session_state[CORPUS_KEY] = version
+        search = load_search(data) if data is not None else None
+    except (OSError, ValueError) as exc:
+        st.session_state.pop(RESULT_KEY, None)
+        st.error(f"The corpus could not be loaded: {exc}")
+        return
     except Exception as exc:
         LOGGER.error("Retrieval setup failed (%s)", type(exc).__name__)
         st.session_state.pop(RESULT_KEY, None)
@@ -66,9 +82,10 @@ def main():
     if preview:
         st.session_state.pop(RESULT_KEY, None)
         st.info(
-            "Interface preview. Live search will be available when the retrieval system is connected. "
+            "Interface preview. Add collected documents to the corpus file to enable live search. "
             "The example text and order below illustrate how results will appear."
         )
+        st.caption(f"Corpus file: {path}")
 
     examples = preview_results() if preview else []
     # Preview controls can update the sample immediately. Live search runs
