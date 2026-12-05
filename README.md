@@ -6,9 +6,11 @@ A CS 410 information retrieval project at the University of Illinois Urbana-Cham
 
 ## Status
 
-Source research and planning are in progress. The repository includes source and section inventories, source-review documentation, and evaluation templates.
+Sources, source sections, evaluation templates, and the project code are here. Preprocessing, TF-IDF and BM25 search, and the Streamlit interface have been included.
 
-The Streamlit interface runs with two labeled examples. Live search and evaluation depend on the collected passages and the TF-IDF and BM25 implementations.
+Nevertheless, live search is not yet working. First of all, we don't have our collected data in the system. Moreover, application startup does not load any data or build retrieval indexes.
+
+There is also an example preview interface which appears only when the retrieval module is absent. However, once the retrieval module is present and its dependencies are installed, the interface enables search even without initialized indexes. As a result, searches return no results.
 
 ## Goal
 
@@ -55,9 +57,9 @@ Responsibilities remain tentative until the team confirms them.
 | --- | --- |
 | `docs/` | Proposal, source review, project plans, decisions, and report template |
 | `data/` | Source and section inventories, plus collection guidance |
-| `src/illiniinfo/` | Streamlit application and retrieval adapter |
+| `src/illiniinfo/` | Preprocessing, TF-IDF and BM25 indexing/retrieval, Streamlit interface, and result adapter |
 | `evaluation/` | Question, judgment, and results templates |
-| `tests/` | Streamlit interface tests |
+| `tests/` | Preprocessing, indexing, retrieval, and Streamlit interface tests |
 | `reports/` | Reserved for experiment reports and presentation links |
 
 ## Running the project
