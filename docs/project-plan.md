@@ -95,3 +95,19 @@ These rules describe planned evaluation. We have not reported measured results.
 We will combine team updates into a progress report on textdata.org using the #progress tag.
 
 Each member will contribute documentation and presentation material for their work. We will add measured results, limitations, reproduction instructions, and final submission links as the project develops.
+
+## Resolve before implementation
+
+| Decision | Current status | Owner |
+| --- | --- | --- |
+| Exact undergraduate CS degree program covered | Open; do not assume CS, CS + X, and Math & CS share requirements | All |
+| Catalog year(s) and handling of unknown years | Open | All |
+| Initial source list and corpus size | Open; keep the collection small | Nick + team |
+| Passage boundaries and common data/result fields | Open | Nick + Kayetan + Yoyo |
+| Relevance, evidence support, duplicate, and MRR-depth rules | Proposed in project-plan.md; team review pending | All |
+| Python version | Proposed: 3.12; not yet confirmed | All |
+| Dependencies and versions | Deferred to implementation | All |
+| Course deadlines and milestone dates | Open | Nick |
+| Repository visibility and instructor access for submission | Proposed: private initially; submission access pending | Nick |
+| Kayetan and Yoyo's GitHub usernames | Not provided; invitations not sent | Nick |
+| Software license | Not selected | All |
