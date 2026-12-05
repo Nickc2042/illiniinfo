@@ -64,11 +64,26 @@ Responsibilities remain tentative until the team confirms them.
 
 ## Running the project
 
-From the repository root, run these commands in a Python 3.12 virtual environment.
+(Optional - but recommended) From the repository root, create and activate a Python 3.12 virtual environment:
 
 ```bash
-python -m pip install -r requirements-ui.txt
+python3.12 -m venv .venv
+source .venv/bin/activate
+```
+
+Install dependencies and start the interface:
+
+```bash
+python -m pip install -r requirements-ui.txt scikit-learn bm25s
 python -m streamlit run src/illiniinfo/app.py
+```
+
+Open the local URL printed in the terminal. Live search currently returns no results because startup does not load data or initialize indexes.
+
+Run the tests:
+
+```bash
+python -m unittest discover -s tests -v
 ```
 
 Open the local URL printed by Streamlit. The preview works before a passage index is available. See the [interface and retrieval handoff](src/illiniinfo/README.md) for the proposed search function and result fields. To run the [interface tests](tests/README.md), use `python -m unittest discover -s tests`.
