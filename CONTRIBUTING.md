@@ -8,7 +8,7 @@
 4. Open a pull request explaining what changed, why, and how it was checked.
 5. Have another teammate review it, then merge and delete the task branch.
 
-Keep `main` usable as the project develops. Record important scope or evaluation decisions in `docs/decisions.md`.
+Keep `main` usable as the project develops. Record important scope or evaluation decisions in `docs/project-plan.md`.
 
 ## What belongs in Git
 
