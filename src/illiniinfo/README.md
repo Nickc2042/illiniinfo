@@ -1,10 +1,12 @@
 # Search interface
 
-Start the [Streamlit app from the repository root](../../README.md#running-the-project). Until a retriever is installed, it shows a fixed example question about CS 225 and the CS technical core. The two example cards link to sources in Nick’s inventory. The course example uses the provisional catalog edition from the inventory. The degree example shows how a missing year appears. Their text and positions are illustrative.
+Start the [Streamlit app from the repository root](../../README.md#running-the-project). When the retrieval module is absent, it shows a fixed example question about CS 225 and the CS technical core. The two example cards link to sources in Nick’s inventory. The course example uses the provisional catalog edition from the inventory. The degree example shows how a missing year appears. Their text and positions are illustrative.
 
 ## Connecting the rankers
 
-The proposed entry point is `search(query, *, method, top_k)` in `src/illiniinfo/retrieval.py`. The UI passes a trimmed question, a method of `"tfidf"` or `"bm25"`, and a maximum result count (five by default). Return an iterable of dictionaries in the ranker’s order. An empty iterable means the search found no passages. If the retrieval implementation uses different names or a different signature, adapt the call in `interface_backend.py`. Either ranker can keep its own internal representation.
+The implemented entry point is `search(query, *, method, top_k)` in `src/illiniinfo/retrieval.py`. The UI passes a trimmed question, a method of `"tfidf"` or `"bm25"`, and a maximum result count (five by default). Return an iterable of dictionaries in the ranker’s order. An empty iterable means that no matching passages or uninitialized indexes. If the retrieval implementation uses different names or a different signature, adapt the call in `interface_backend.py`. Either ranker can keep its own internal representation.
+
+Call `buildIndexes(docs)` before searching. Application startup doesn''t currently make this call.
 
 | Result field | What the interface uses |
 | --- | --- |
