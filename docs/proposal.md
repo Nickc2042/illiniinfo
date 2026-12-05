@@ -1,36 +1,37 @@
-# Project proposal
+#project #proposal #information-retrieval #university-search #question-answering #document-ranking #progress
 
-**Project Title:** University Information Assistant for Students  
-**Project Name:** IlliniInfo  
-**Team Members:** Nick Chaudhari, Kayetan Jarzabek, Yoyo Lin  
-**Project Coordinator:** Nick Chaudhari
+**Project Title:** University Information Assistant for Students
 
-## Project Description
+**Team Members:** Nick Chaudhari (nchau39), Kayetan Jarzabek (kayetan2), Yoyo Lin (yoyolin2)
 
-IlliniInfo will help UIUC students find academic information through a search interface returning relevant passages and official source links. Our initial focus is undergraduate Computer Science degree requirements and related course information.
+**Project Coordinator:** Nick Chaudhari (nchau39)
 
-Students often search several university pages to understand requirements. We will bring relevant degree and policy passages together while preserving headings, source links, and catalog-year context.
+## Project Description:
 
-For a manageable prototype, we will select a small collection of public Academic Catalog pages and relevant university policy sections. We will collect the text in a shared dataset, divide the text into searchable passages, and compare TF-IDF and BM25 ranking. A Streamlit interface will accept student questions and display ranked passages with citations.
+IlliniInfo will help UIUC students find academic information through a search interface that returns relevant passages and links to official sources. Our initial focus will be undergraduate Computer Science degree requirements and related course information. Students often navigate multiple university pages to understand requirements; our tool will bring supporting information together while preserving its source and context. Compared with browsing individual university pages, IlliniInfo will bring relevant degree and policy passages together in one search interface, with citations and catalog-year context.
 
-We will evaluate approximately 25-30 representative questions using manual relevance judgments, Precision@5, and mean reciprocal rank. We will also check whether displayed passages support the requested information.
+For a manageable prototype, we will curate a small collection of public Academic Catalog pages and selected university policy sections relevant to these questions. We will clean and divide documents into searchable passages, retain headings and catalog-year information, and compare TF-IDF and BM25 ranking. A Streamlit interface will accept student questions and display ranked passages with citations. This approach emphasizes verifiable evidence rather than unsupported answers.
 
-Broader degree coverage, Course Explorer integration, and generated summaries are optional extensions after the core search workflow functions.
+We will evaluate approximately 25-30 representative questions using manually judged relevance, Precision@5, and mean reciprocal rank. We will also check whether displayed passages support the requested information. Broader degree coverage, Course Explorer integration, and generated summaries are optional extensions after the core search workflow functions.
 
-Tentatively, Nick will lead source collection and organization. Kayetan will lead preprocessing, indexing, and retrieval. Yoyo will lead interface development and integration. All members will contribute to evaluation, testing, documentation, and presentation work.
+Tentatively, Nick will lead collection and preprocessing, Kayetan will implement indexing and retrieval, and Yoyo will lead interface development. All members will contribute to evaluation, testing, and documentation.
 
-## Progress Report
+## Progress Report:
 
-Pending. We will combine each member’s updates into a team progress report for textdata.org using the #progress tag.
+We organized nine official sources, reviewed selected sections from four catalog PDFs, and identified 18 sections or course entries for collection. We developed a Streamlit interface prototype with ranking options, passage cards, official links, and catalog-year labels. We also implemented an initial TF-IDF index using cosine similarity. All six tests passed, covering interface behavior and a basic retrieval example. The interface uses illustrative records, and the retrieval test uses three sample passages.
 
-The report will describe completed work, current issues, and next steps.
+### Remaining tasks:
 
-Working draft: [Progress report template](progress-report.md).
+We need to confirm the degree program and catalog edition, collect source text, implement preprocessing and BM25, and connect retrieval to the interface. We will evaluate approximately 25–30 questions using Precision@5 and MRR, review passage support, and prepare the presentation.
 
-## Project Code + Documentation Submission Link
+### Challenges:
+
+Some catalog HTML pages returned access errors, so we used official PDF text for the initial review. We still need to verify source editions and preserve headings, tables, footnotes, and exceptions. Integration requires converting passage positions and scores into records containing passage text and source information.
+
+## Project Code + Documentation Submission Link:
 
 https://github.com/Nickc2042/illiniinfo
 
-## Project Presentation Submission Link
+## Project Presentation Submission Link:
 
-Pending. We will add the final Illinois MediaSpace link when available.
+https://mediaspace.illinois.edu/.... (To be completed later)
