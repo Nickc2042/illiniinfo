@@ -47,20 +47,18 @@ Responsibilities remain tentative until the team confirms them.
 
 1. Read the [proposal](docs/proposal.md).
 2. Review the [source inventory](data/nick_source_manifest.csv), [section inventory](data/nick_section_inventory.csv), and [source review](docs/nick_source_review.md).
-3. Review the [project plan](docs/project-plan.md), [backlog](docs/backlog.md), and [open decisions](docs/decisions.md).
+3. Review the [project plan and open decisions](docs/project-plan.md).
 4. Use the [contribution workflow](CONTRIBUTING.md) for future changes.
-5. Refer to the [setup guide](docs/setup.md) for repository and team setup instructions.
 
 ## Repository layout
 
 | Path | Purpose |
 | --- | --- |
-| `docs/` | Proposal, source review, project plans, decisions, and report template |
+| `docs/` | Proposal, source review, and project plan |
 | `data/` | Source and section inventories, plus collection guidance |
 | `src/illiniinfo/` | Preprocessing, TF-IDF and BM25 indexing/retrieval, Streamlit interface, and result adapter |
 | `evaluation/` | Question, judgment, and results templates |
 | `tests/` | Preprocessing, indexing, retrieval, and Streamlit interface tests |
-| `reports/` | Reserved for experiment reports and presentation links |
 
 ## Running the project
 
