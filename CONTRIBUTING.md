@@ -22,4 +22,4 @@ Before connecting collection, retrieval, and the interface, agree on the passage
 
 ## Checks
 
-Documentation changes: check links and accuracy. Later code changes: run the relevant tests and record the command and result in the pull request. Do not claim an unrun check passed. No automated checks or tests are installed in this foundation.
+Documentation changes: check links and accuracy. Later code changes: run the relevant tests and record the command and result in the pull request. Do not claim an unrun check passed. Run the existing tests from the repository root with `python -m unittest discover -s tests`.
