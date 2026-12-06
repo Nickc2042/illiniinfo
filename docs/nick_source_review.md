@@ -1,25 +1,26 @@
 My source review
 
-Research date: November 15, 2026.
+Research date: November 15, 2026.  
+Current source capture and dataset date: December 5, 2026.  
 Time zone: America/Chicago.
 
 Purpose
 
-I select official sources, organize records, and preserve program and year information.
+I use formal sources, collect records, and retain data about programs and catalog years.
 
-My first pass uses Grainger Computer Science BS and the 2026-2027 catalog. My team still needs to confirm both choices. I am keeping Math & CS and CS + X requirements separate.
+My first scan includes the Grainger Computer Science BS and the 2026-2027 undergraduate catalog. My team has to agree on both decisions, yet I separate the requirements for Math & CS and CS + X into categories.
 
 Source selection
 
-I selected official university sources related to the proposed degree or relevant policies. I recorded program, edition, and access details in the source inventory.
+I referred to official university sources about the degree proposal or the applicable policies and noted the program, edition and source in the inventory.
 
-I keep degree requirements, course descriptions, and schedules separate. I will treat matching HTML and PDF versions as one source and keep different editions separate.
+I keep the requirements, course details and schedules from all documents as separate items. I will regard matching HTML and PDF versions as one source and keep multiple editions as different items.
 
 Selected core sources
 
 Computer Science BS requirements
 
-My main degree source. I reviewed selected PDF sections and visually checked the first page.
+My main degree source. I reviewed selected PDF sections and visually checked pages 1–4.
 
 CS course catalog
 
@@ -45,20 +46,22 @@ I am using the catalog homepage for edition context and keeping the Math & CS de
 
 Collection findings
 
-Course descriptions alone do not establish degree requirements. I will preserve program labels and record catalog editions separately from PDF update months.
+Program degree requirements are not established through course descriptions alone. I kept program names and recorded catalog editions separately from PDF update months.
 
-Several HTML requests returned 403 errors. I used available official PDF text. Cached text does not confirm a fresh source capture.
+In some instances, I received 403 errors from multiple HTML pages. Thus, to resolve this problem, I downloaded four PDF versions from Print Options of corresponding official pages. Each publishing page displayed the 2026-2027 edition when downloaded. The collection uses downloaded PDFs rather than cached text.
 
-I identified tables, footnotes, course options, and exceptions to preserve during preprocessing. Passage splitting still needs implementation.
+As part of the project, I gathered 31 section/course records, including 17 degree sections, seven CS entries, five MATH entries, and two general education sections. The data is available in data/documents.json, while source and metadata information is available in data/source_captures.json and data/collection_log.json. Additionally, the four source PDFs were saved in the data/raw/2026-12-05/ directory.
 
-This batch excludes semester availability, open seats, instructor assignments, and personal degree audits. I will label any sample course sequences as planning guidance.
+In addition to sections, I have included tables, footnotes, course options, and exceptions along with section details. However, the repository’s current preprocessing produces 58 passages of up to 150 words each. We need to review passage boundaries since the process can separate requirements from exceptions.
 
-Next collection batch
+Collection status and next steps
 
-I will confirm the program and edition with my team, then collect text from the 4 proposed core sources.
+I collected text from the 4 core sources. I will confirm the program and edition with my team.
 
-I will record source IDs, URLs, catalog years, and collection dates in our shared dataset.
+I recorded source IDs, URLs, catalog years, and collection dates in our shared dataset.
+
+The application supports corpus loading. Set ILLINIINFO_CORPUS_PATH=data/documents.json to use this collection.
 
 I will verify the pending policy source and resolve version or effective-date differences before combining content.
 
-My source collection is unfinished.
+My four-source collection is complete. Team review, passage review, and evaluation remain unfinished.
