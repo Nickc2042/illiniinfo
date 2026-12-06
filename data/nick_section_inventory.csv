@@ -1,0 +1,22 @@
+source,section,section_id,source_document_id
+CS BS requirements,Graduation requirements,NICK-SECTION-001,UIUC-CSBS-001
+CS BS requirements,General education requirements,NICK-SECTION-002,UIUC-CSBS-001
+CS BS requirements,Math and science requirements,NICK-SECTION-003,UIUC-CSBS-001
+CS BS requirements,CS technical core,NICK-SECTION-004,UIUC-CSBS-001
+CS BS requirements,"Technical electives, team projects and focus areas",NICK-SECTION-005,UIUC-CSBS-001
+CS courses,CS 124,NICK-SECTION-006,UIUC-CS-002
+CS courses,CS 128,NICK-SECTION-007,UIUC-CS-002
+CS courses,CS 173,NICK-SECTION-008,UIUC-CS-002
+CS courses,CS 222,NICK-SECTION-009,UIUC-CS-002
+CS courses,CS 225,NICK-SECTION-010,UIUC-CS-002
+CS courses,CS 374,NICK-SECTION-011,UIUC-CS-002
+CS courses,CS 410 (optional),NICK-SECTION-012,UIUC-CS-002
+MATH courses,MATH 220 and MATH 221,NICK-SECTION-013,UIUC-MATH-003
+MATH courses,MATH 231,NICK-SECTION-014,UIUC-MATH-003
+MATH courses,MATH 241,NICK-SECTION-015,UIUC-MATH-003
+MATH courses,MATH 257,NICK-SECTION-016,UIUC-MATH-003
+General education,Undergraduate writing,NICK-SECTION-017,UIUC-GENED-004
+General education,Language other than English,NICK-SECTION-018,UIUC-GENED-004
+CS BS requirements,Orientation and professional development,NICK-SECTION-019,UIUC-CSBS-001
+CS BS requirements,Advanced electives,NICK-SECTION-020,UIUC-CSBS-001
+CS BS requirements,Free electives,NICK-SECTION-021,UIUC-CSBS-001

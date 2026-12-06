@@ -1,0 +1,105 @@
+[
+  {
+    "source_document_id": "UIUC-CSBS-001",
+    "title": "Computer Science, BS",
+    "source_url": "https://catalog.illinois.edu/undergraduate/engineering/computer-science-bs/",
+    "download_url": "https://catalog.illinois.edu/undergraduate/engineering/computer-science-bs/computer-science-bs.pdf",
+    "snapshot_path": "data/raw/2026-12-05/computer-science-bs.pdf",
+    "sha256": "8211ad5962f6f48337f4e6c111ae109607563a00a04a98765bf8b41d340b1128",
+    "collection_date": "2026-12-05",
+    "collection_timezone": "America/Chicago",
+    "catalog_year": "2026-2027",
+    "content_as_of": "2026-11",
+    "edition_evidence": {
+      "method": "Official publisher page observed in browser when downloading its page PDF",
+      "page_title": "Computer Science, BS | 2026-2027 Course Catalog | University of Illinois Urbana-Champaign",
+      "header": "2026-2027 Course Catalog",
+      "control": "Print Options > Download Page (PDF)",
+      "qualification": "Edition is established by the publishing page; PDF footer independently supplies only the update month."
+    },
+    "capture_method": "Browser download from official catalog Print Options; shell and web-tool requests returned challenge/errors.",
+    "review_status": "publisher_edition_observed; relevant_pdf_pages_visually_reviewed; selected_text_extracted",
+    "visual_review_pages": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "source_document_id": "UIUC-CS-002",
+    "title": "CS - Computer Science",
+    "source_url": "https://catalog.illinois.edu/courses-of-instruction/cs/",
+    "download_url": "https://catalog.illinois.edu/courses-of-instruction/cs/cs.pdf",
+    "snapshot_path": "data/raw/2026-12-05/cs.pdf",
+    "sha256": "841f8d1ff1b150a83c2cc59de6034f280a0f516c1d50c1195ceb210ed9a055bd",
+    "collection_date": "2026-12-05",
+    "collection_timezone": "America/Chicago",
+    "catalog_year": "2026-2027",
+    "content_as_of": "2026-12",
+    "edition_evidence": {
+      "method": "Official publisher page observed in browser when downloading its page PDF",
+      "page_title": "CS - Computer Science | 2026-2027 Course Catalog | University of Illinois Urbana-Champaign",
+      "header": "2026-2027 Course Catalog",
+      "control": "Print Options > Download Page (PDF)",
+      "qualification": "Edition is established by the publishing page; PDF footer independently supplies only the update month."
+    },
+    "capture_method": "Browser download from official catalog Print Options; shell and web-tool requests returned challenge/errors.",
+    "review_status": "publisher_edition_observed; relevant_pdf_pages_visually_reviewed; selected_text_extracted",
+    "visual_review_pages": [
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "source_document_id": "UIUC-MATH-003",
+    "title": "MATH - Mathematics",
+    "source_url": "https://catalog.illinois.edu/courses-of-instruction/math/",
+    "download_url": "https://catalog.illinois.edu/courses-of-instruction/math/math.pdf",
+    "snapshot_path": "data/raw/2026-12-05/math.pdf",
+    "sha256": "349e5085edbcda256de637b1b6278474d10afa26463a596452a5099fbfe75ae6",
+    "collection_date": "2026-12-05",
+    "collection_timezone": "America/Chicago",
+    "catalog_year": "2026-2027",
+    "content_as_of": "2026-12",
+    "edition_evidence": {
+      "method": "Official publisher page observed in browser when downloading its page PDF",
+      "page_title": "MATH - Mathematics | 2026-2027 Course Catalog | University of Illinois Urbana-Champaign",
+      "header": "2026-2027 Course Catalog",
+      "control": "Print Options > Download Page (PDF)",
+      "qualification": "Edition is established by the publishing page; PDF footer independently supplies only the update month."
+    },
+    "capture_method": "Browser download from official catalog Print Options; shell and web-tool requests returned challenge/errors.",
+    "review_status": "publisher_edition_observed; relevant_pdf_pages_visually_reviewed; selected_text_extracted",
+    "visual_review_pages": [
+      1,
+      2
+    ]
+  },
+  {
+    "source_document_id": "UIUC-GENED-004",
+    "title": "Degree and General Education Requirements",
+    "source_url": "https://catalog.illinois.edu/general-information/degree-general-education-requirements/",
+    "download_url": "https://catalog.illinois.edu/general-information/degree-general-education-requirements/degree-general-education-requirements.pdf",
+    "snapshot_path": "data/raw/2026-12-05/degree-general-education-requirements.pdf",
+    "sha256": "d768c7b5ae40f2ba34f4fedd2abd8673522a86bff64e3e72fa396a31ef279a1f",
+    "collection_date": "2026-12-05",
+    "collection_timezone": "America/Chicago",
+    "catalog_year": "2026-2027",
+    "content_as_of": "2026-06",
+    "edition_evidence": {
+      "method": "Official publisher page observed in browser when downloading its page PDF",
+      "page_title": "Degree and General Education Requirements | 2026-2027 Course Catalog | University of Illinois Urbana-Champaign",
+      "header": "2026-2027 Course Catalog",
+      "control": "Print Options > Download Page (PDF)",
+      "qualification": "Edition is established by the publishing page; PDF footer independently supplies only the update month."
+    },
+    "capture_method": "Browser download from official catalog Print Options; shell and web-tool requests returned challenge/errors.",
+    "review_status": "publisher_edition_observed; relevant_pdf_pages_visually_reviewed; selected_text_extracted",
+    "visual_review_pages": [
+      1,
+      2
+    ]
+  }
+]
