@@ -35,6 +35,9 @@ def preProcessDoc(doc, maxWords=150):
             "source_url": doc["source_url"],
             "catalog_year": doc.get("catalog_year")
         }
+        for field in ("degree_program", "collection_date"):
+            if field in doc:
+                passage[field] = doc[field]
         passages.append(passage)
 
     return passages
