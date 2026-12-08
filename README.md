@@ -91,7 +91,6 @@ The tests include file-to-interface searches with both real rankers, corpus vali
 ## Submission links
 
 - Code and documentation: https://github.com/Nickc2042/illiniinfo
-- Presentation: Pending. We will add the Illinois MediaSpace link when available.
 
 ## Project context
 
