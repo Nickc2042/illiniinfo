@@ -71,10 +71,12 @@ Install dependencies and start the interface:
 
 ```bash
 python -m pip install -r requirements-ui.txt
-python -m streamlit run src/illiniinfo/app.py
+ILLINIINFO_CORPUS_PATH=data/documents.json python -m streamlit run src/illiniinfo/app.py
 ```
 
-Put the collected documents in `data/documents.jsonl`, or set `ILLINIINFO_CORPUS_PATH` to a JSON or JSONL file before starting Streamlit. Relative paths are resolved from the repository root. See the [corpus format and data handoff](src/illiniinfo/README.md#corpus-file) for the required fields and a complete record example.
+Run these commands from the repository root. The environment variable selects the included collection in `data/documents.json` and enables live search.
+
+To search a different collection, replace `data/documents.json` in the command above with the path to your JSON or JSONL file. Relative corpus paths are resolved from the repository root. See the corpus format and data handoff for the required fields and a complete record example.
 
 Open the local URL printed in the terminal. Startup initializes both rankers using the same corpus. Changing the corpus file reloads the indexes on the next interaction and clears results from the previous version.
 
