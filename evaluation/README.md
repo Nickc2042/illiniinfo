@@ -40,6 +40,8 @@ Run `reference-v1-41e3ea24bb2a`, using the frozen evaluator and dataset at commi
 
 Both systems place a relevant passage first for 22 of the 25 questions, and within the first three for every question. TF-IDF scores slightly higher on this particular reference set; the small, constructed sample does not establish a general ranking advantage.
 
+The app's separate `top_k=5` searches were also checked. BM25 can select different equal-score passage IDs when requesting five results instead of the full ranking; for these 25 questions, P@5, Hit@5, and the first relevant rank remain unchanged. The retained rankings use the documented full-depth request.
+
 The measured system comparison is in [results.csv](results.csv); [per_query.csv](per_query.csv) explains each question, and [rankings.csv](rankings.csv) retains all returned passage identifiers and scores. These files are produced by the command above, rather than entered by hand.
 
 ## Interpretation and limits
