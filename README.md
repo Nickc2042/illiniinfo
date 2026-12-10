@@ -8,7 +8,7 @@ A CS 410 information retrieval project at the University of Illinois Urbana-Cham
 
 The application loads collected JSON or JSONL documents, prepares passages, builds TF-IDF and BM25 indexes, and displays ranked passages with citations. Indexes are reused while the file contents stay the same.
 
-The repository currently contains source inventories and evaluation templates. Supply the collected text using the [corpus format](src/illiniinfo/README.md#corpus-file). Until the corpus file is available, the interface displays labeled examples with search disabled. Empty or invalid files display an error.
+The included collection contains 31 records from four official 2026-2027 UIUC Academic Catalog sources, producing 58 searchable passages. See the [quantitative evaluation](evaluation/README.md) for a 25-question source-reference comparison, reproduction instructions, and limitations. Its provisional relevance labels still need team review.
 
 ## Goal
 
@@ -55,7 +55,7 @@ Responsibilities remain tentative until the team confirms them.
 | `docs/` | Proposal, source review, and project plan |
 | `data/` | Source and section inventories, plus collection guidance |
 | `src/illiniinfo/` | Preprocessing, TF-IDF and BM25 indexing/retrieval, Streamlit interface, and result adapter |
-| `evaluation/` | Question, judgment, and results templates |
+| `evaluation/` | Reference questions, passage judgments, evaluation runner, and measured results |
 | `tests/` | Preprocessing, indexing, retrieval, and Streamlit interface tests |
 
 ## Running the project
@@ -86,7 +86,7 @@ Run the tests:
 python -m unittest discover -s tests -v
 ```
 
-The tests include file-to-interface searches with both real rankers, corpus validation, reloads, independent indexes, and the existing retrieval and interface checks. Ranking quality still requires collected documents and manual relevance judgments.
+The tests include file-to-interface searches with both real rankers, corpus validation, reloads, independent indexes, and retrieval and interface checks. Software tests are separate from the [retrieval evaluation](evaluation/README.md); the latter uses provisional source-reference labels and does not establish independently judged search quality.
 
 ## Submission links
 

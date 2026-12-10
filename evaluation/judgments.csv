@@ -1,1 +1,1451 @@
 query_id,passage_id,relevance,supports_requested_information,judge,notes
+Q01,UIUC-CSBS-001-2026-2027-graduation-p001,1,yes,source-reference-v1,States the minimum total degree hours as 128.
+Q01,UIUC-CSBS-001-2026-2027-gened-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-gened-p002,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-orientation-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-math-science-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-math-science-p002,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-technical-core-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-advanced-electives-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-free-electives-p001,1,yes,source-reference-v1,States the minimum total degree hours as 128.
+Q01,UIUC-CSBS-001-2026-2027-technical-elective-rules-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-technical-elective-rules-p002,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-team-project-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-team-project-p002,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-team-project-p003,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-focus-01-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-focus-01-p002,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-focus-01-p003,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-focus-02-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-focus-02-p002,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-focus-02-p003,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-focus-03-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-focus-03-p002,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-focus-03-p003,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-focus-03-p004,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-focus-04-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-focus-04-p002,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-focus-04-p003,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-focus-05-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-focus-05-p002,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-focus-05-p003,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-focus-06-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-focus-06-p002,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-focus-06-p003,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-focus-07-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-focus-07-p002,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-focus-07-p003,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-focus-08-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-focus-08-p002,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CSBS-001-2026-2027-focus-08-p003,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CS-002-2026-2027-CS124-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CS-002-2026-2027-CS128-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CS-002-2026-2027-CS173-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CS-002-2026-2027-CS222-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CS-002-2026-2027-CS225-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CS-002-2026-2027-CS374-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-CS-002-2026-2027-CS410-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-MATH-003-2026-2027-MATH220-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-MATH-003-2026-2027-MATH221-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-MATH-003-2026-2027-MATH231-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-MATH-003-2026-2027-MATH241-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-MATH-003-2026-2027-MATH257-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-GENED-004-2026-2027-undergraduate-writing-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-GENED-004-2026-2027-undergraduate-writing-p002,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-GENED-004-2026-2027-undergraduate-writing-p003,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-GENED-004-2026-2027-language-p001,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-GENED-004-2026-2027-language-p002,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-GENED-004-2026-2027-language-p003,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q01,UIUC-GENED-004-2026-2027-language-p004,0,no,source-reference-v1,Does not state the minimum total degree hours.
+Q02,UIUC-CSBS-001-2026-2027-graduation-p001,1,yes,source-reference-v1,States a 2.0 technical GPA and identifies CS and Math courses.
+Q02,UIUC-CSBS-001-2026-2027-gened-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-gened-p002,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-orientation-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-math-science-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-math-science-p002,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-technical-core-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-advanced-electives-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-free-electives-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-technical-elective-rules-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-technical-elective-rules-p002,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-team-project-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-team-project-p002,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-team-project-p003,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-focus-01-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-focus-01-p002,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-focus-01-p003,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-focus-02-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-focus-02-p002,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-focus-02-p003,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-focus-03-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-focus-03-p002,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-focus-03-p003,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-focus-03-p004,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-focus-04-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-focus-04-p002,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-focus-04-p003,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-focus-05-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-focus-05-p002,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-focus-05-p003,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-focus-06-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-focus-06-p002,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-focus-06-p003,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-focus-07-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-focus-07-p002,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-focus-07-p003,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-focus-08-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-focus-08-p002,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CSBS-001-2026-2027-focus-08-p003,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CS-002-2026-2027-CS124-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CS-002-2026-2027-CS128-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CS-002-2026-2027-CS173-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CS-002-2026-2027-CS222-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CS-002-2026-2027-CS225-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CS-002-2026-2027-CS374-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-CS-002-2026-2027-CS410-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-MATH-003-2026-2027-MATH220-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-MATH-003-2026-2027-MATH221-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-MATH-003-2026-2027-MATH231-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-MATH-003-2026-2027-MATH241-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-MATH-003-2026-2027-MATH257-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-GENED-004-2026-2027-undergraduate-writing-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-GENED-004-2026-2027-undergraduate-writing-p002,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-GENED-004-2026-2027-undergraduate-writing-p003,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-GENED-004-2026-2027-language-p001,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-GENED-004-2026-2027-language-p002,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-GENED-004-2026-2027-language-p003,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q02,UIUC-GENED-004-2026-2027-language-p004,0,no,source-reference-v1,Does not state the technical GPA threshold and covered subjects.
+Q03,UIUC-CSBS-001-2026-2027-graduation-p001,1,yes,source-reference-v1,States the minimum 40 hours of upper-division coursework.
+Q03,UIUC-CSBS-001-2026-2027-gened-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-gened-p002,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-orientation-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-math-science-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-math-science-p002,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-technical-core-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-advanced-electives-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-free-electives-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-technical-elective-rules-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-technical-elective-rules-p002,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-team-project-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-team-project-p002,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-team-project-p003,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-focus-01-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-focus-01-p002,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-focus-01-p003,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-focus-02-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-focus-02-p002,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-focus-02-p003,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-focus-03-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-focus-03-p002,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-focus-03-p003,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-focus-03-p004,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-focus-04-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-focus-04-p002,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-focus-04-p003,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-focus-05-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-focus-05-p002,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-focus-05-p003,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-focus-06-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-focus-06-p002,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-focus-06-p003,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-focus-07-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-focus-07-p002,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-focus-07-p003,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-focus-08-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-focus-08-p002,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CSBS-001-2026-2027-focus-08-p003,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CS-002-2026-2027-CS124-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CS-002-2026-2027-CS128-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CS-002-2026-2027-CS173-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CS-002-2026-2027-CS222-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CS-002-2026-2027-CS225-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CS-002-2026-2027-CS374-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-CS-002-2026-2027-CS410-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-MATH-003-2026-2027-MATH220-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-MATH-003-2026-2027-MATH221-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-MATH-003-2026-2027-MATH231-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-MATH-003-2026-2027-MATH241-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-MATH-003-2026-2027-MATH257-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-GENED-004-2026-2027-undergraduate-writing-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-GENED-004-2026-2027-undergraduate-writing-p002,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-GENED-004-2026-2027-undergraduate-writing-p003,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-GENED-004-2026-2027-language-p001,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-GENED-004-2026-2027-language-p002,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-GENED-004-2026-2027-language-p003,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q03,UIUC-GENED-004-2026-2027-language-p004,0,no,source-reference-v1,Does not state the upper-division graduation-hour requirement.
+Q04,UIUC-CSBS-001-2026-2027-graduation-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-gened-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-gened-p002,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-orientation-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-math-science-p001,1,yes,source-reference-v1,Explicitly allows the substitution and says four of five hours count.
+Q04,UIUC-CSBS-001-2026-2027-math-science-p002,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-technical-core-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-advanced-electives-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-free-electives-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-technical-elective-rules-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-technical-elective-rules-p002,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-team-project-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-team-project-p002,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-team-project-p003,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-focus-01-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-focus-01-p002,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-focus-01-p003,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-focus-02-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-focus-02-p002,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-focus-02-p003,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-focus-03-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-focus-03-p002,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-focus-03-p003,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-focus-03-p004,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-focus-04-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-focus-04-p002,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-focus-04-p003,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-focus-05-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-focus-05-p002,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-focus-05-p003,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-focus-06-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-focus-06-p002,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-focus-06-p003,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-focus-07-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-focus-07-p002,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-focus-07-p003,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-focus-08-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-focus-08-p002,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CSBS-001-2026-2027-focus-08-p003,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CS-002-2026-2027-CS124-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CS-002-2026-2027-CS128-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CS-002-2026-2027-CS173-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CS-002-2026-2027-CS222-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CS-002-2026-2027-CS225-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CS-002-2026-2027-CS374-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-CS-002-2026-2027-CS410-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-MATH-003-2026-2027-MATH220-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-MATH-003-2026-2027-MATH221-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-MATH-003-2026-2027-MATH231-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-MATH-003-2026-2027-MATH241-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-MATH-003-2026-2027-MATH257-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-GENED-004-2026-2027-undergraduate-writing-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-GENED-004-2026-2027-undergraduate-writing-p002,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-GENED-004-2026-2027-undergraduate-writing-p003,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-GENED-004-2026-2027-language-p001,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-GENED-004-2026-2027-language-p002,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-GENED-004-2026-2027-language-p003,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q04,UIUC-GENED-004-2026-2027-language-p004,0,no,source-reference-v1,Does not establish both the degree substitution and countable hours.
+Q05,UIUC-CSBS-001-2026-2027-graduation-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-gened-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-gened-p002,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-orientation-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-math-science-p001,1,yes,source-reference-v1,"Lists MATH 257, MATH 415, and MATH 416 as alternatives in the degree requirement."
+Q05,UIUC-CSBS-001-2026-2027-math-science-p002,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-technical-core-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-advanced-electives-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-free-electives-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-technical-elective-rules-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-technical-elective-rules-p002,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-team-project-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-team-project-p002,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-team-project-p003,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-focus-01-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-focus-01-p002,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-focus-01-p003,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-focus-02-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-focus-02-p002,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-focus-02-p003,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-focus-03-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-focus-03-p002,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-focus-03-p003,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-focus-03-p004,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-focus-04-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-focus-04-p002,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-focus-04-p003,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-focus-05-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-focus-05-p002,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-focus-05-p003,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-focus-06-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-focus-06-p002,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-focus-06-p003,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-focus-07-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-focus-07-p002,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-focus-07-p003,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-focus-08-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-focus-08-p002,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CSBS-001-2026-2027-focus-08-p003,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CS-002-2026-2027-CS124-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CS-002-2026-2027-CS128-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CS-002-2026-2027-CS173-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CS-002-2026-2027-CS222-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CS-002-2026-2027-CS225-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CS-002-2026-2027-CS374-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-CS-002-2026-2027-CS410-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-MATH-003-2026-2027-MATH220-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-MATH-003-2026-2027-MATH221-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-MATH-003-2026-2027-MATH231-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-MATH-003-2026-2027-MATH241-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-MATH-003-2026-2027-MATH257-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-GENED-004-2026-2027-undergraduate-writing-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-GENED-004-2026-2027-undergraduate-writing-p002,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-GENED-004-2026-2027-undergraduate-writing-p003,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-GENED-004-2026-2027-language-p001,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-GENED-004-2026-2027-language-p002,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-GENED-004-2026-2027-language-p003,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q05,UIUC-GENED-004-2026-2027-language-p004,0,no,source-reference-v1,Does not list the degree-approved linear algebra alternatives.
+Q06,UIUC-CSBS-001-2026-2027-graduation-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-gened-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-gened-p002,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-orientation-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-math-science-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-math-science-p002,1,yes,source-reference-v1,"States the restriction on other 100-level ASTR courses after selecting ASTR 121, 122, or 150."
+Q06,UIUC-CSBS-001-2026-2027-technical-core-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-advanced-electives-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-free-electives-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-technical-elective-rules-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-technical-elective-rules-p002,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-team-project-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-team-project-p002,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-team-project-p003,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-focus-01-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-focus-01-p002,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-focus-01-p003,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-focus-02-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-focus-02-p002,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-focus-02-p003,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-focus-03-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-focus-03-p002,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-focus-03-p003,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-focus-03-p004,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-focus-04-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-focus-04-p002,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-focus-04-p003,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-focus-05-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-focus-05-p002,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-focus-05-p003,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-focus-06-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-focus-06-p002,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-focus-06-p003,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-focus-07-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-focus-07-p002,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-focus-07-p003,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-focus-08-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-focus-08-p002,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CSBS-001-2026-2027-focus-08-p003,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CS-002-2026-2027-CS124-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CS-002-2026-2027-CS128-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CS-002-2026-2027-CS173-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CS-002-2026-2027-CS222-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CS-002-2026-2027-CS225-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CS-002-2026-2027-CS374-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-CS-002-2026-2027-CS410-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-MATH-003-2026-2027-MATH220-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-MATH-003-2026-2027-MATH221-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-MATH-003-2026-2027-MATH231-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-MATH-003-2026-2027-MATH241-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-MATH-003-2026-2027-MATH257-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-GENED-004-2026-2027-undergraduate-writing-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-GENED-004-2026-2027-undergraduate-writing-p002,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-GENED-004-2026-2027-undergraduate-writing-p003,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-GENED-004-2026-2027-language-p001,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-GENED-004-2026-2027-language-p002,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-GENED-004-2026-2027-language-p003,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q06,UIUC-GENED-004-2026-2027-language-p004,0,no,source-reference-v1,Does not state the ASTR science-elective/free-elective restriction.
+Q07,UIUC-CSBS-001-2026-2027-graduation-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-gened-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-gened-p002,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-orientation-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-math-science-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-math-science-p002,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-technical-core-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-advanced-electives-p001,1,yes,source-reference-v1,States at least two advanced elective courses totaling at least six credit hours.
+Q07,UIUC-CSBS-001-2026-2027-free-electives-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-technical-elective-rules-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-technical-elective-rules-p002,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-team-project-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-team-project-p002,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-team-project-p003,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-focus-01-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-focus-01-p002,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-focus-01-p003,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-focus-02-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-focus-02-p002,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-focus-02-p003,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-focus-03-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-focus-03-p002,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-focus-03-p003,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-focus-03-p004,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-focus-04-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-focus-04-p002,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-focus-04-p003,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-focus-05-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-focus-05-p002,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-focus-05-p003,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-focus-06-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-focus-06-p002,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-focus-06-p003,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-focus-07-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-focus-07-p002,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-focus-07-p003,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-focus-08-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-focus-08-p002,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CSBS-001-2026-2027-focus-08-p003,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CS-002-2026-2027-CS124-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CS-002-2026-2027-CS128-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CS-002-2026-2027-CS173-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CS-002-2026-2027-CS222-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CS-002-2026-2027-CS225-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CS-002-2026-2027-CS374-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-CS-002-2026-2027-CS410-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-MATH-003-2026-2027-MATH220-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-MATH-003-2026-2027-MATH221-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-MATH-003-2026-2027-MATH231-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-MATH-003-2026-2027-MATH241-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-MATH-003-2026-2027-MATH257-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-GENED-004-2026-2027-undergraduate-writing-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-GENED-004-2026-2027-undergraduate-writing-p002,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-GENED-004-2026-2027-undergraduate-writing-p003,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-GENED-004-2026-2027-language-p001,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-GENED-004-2026-2027-language-p002,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-GENED-004-2026-2027-language-p003,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q07,UIUC-GENED-004-2026-2027-language-p004,0,no,source-reference-v1,Does not state the advanced-elective course and credit minimums.
+Q08,UIUC-CSBS-001-2026-2027-graduation-p001,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CSBS-001-2026-2027-gened-p001,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CSBS-001-2026-2027-gened-p002,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CSBS-001-2026-2027-orientation-p001,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CSBS-001-2026-2027-math-science-p001,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CSBS-001-2026-2027-math-science-p002,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CSBS-001-2026-2027-technical-core-p001,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CSBS-001-2026-2027-advanced-electives-p001,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CSBS-001-2026-2027-free-electives-p001,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CSBS-001-2026-2027-technical-elective-rules-p001,1,yes,source-reference-v1,States at least six additional technical electives totaling at least eighteen hours.
+Q08,UIUC-CSBS-001-2026-2027-technical-elective-rules-p002,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CSBS-001-2026-2027-team-project-p001,1,yes,source-reference-v1,States at least six additional technical electives totaling at least eighteen hours.
+Q08,UIUC-CSBS-001-2026-2027-team-project-p002,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CSBS-001-2026-2027-team-project-p003,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CSBS-001-2026-2027-focus-01-p001,1,yes,source-reference-v1,States at least six additional technical electives totaling at least eighteen hours.
+Q08,UIUC-CSBS-001-2026-2027-focus-01-p002,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CSBS-001-2026-2027-focus-01-p003,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CSBS-001-2026-2027-focus-02-p001,1,yes,source-reference-v1,States at least six additional technical electives totaling at least eighteen hours.
+Q08,UIUC-CSBS-001-2026-2027-focus-02-p002,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CSBS-001-2026-2027-focus-02-p003,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CSBS-001-2026-2027-focus-03-p001,1,yes,source-reference-v1,States at least six additional technical electives totaling at least eighteen hours.
+Q08,UIUC-CSBS-001-2026-2027-focus-03-p002,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CSBS-001-2026-2027-focus-03-p003,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CSBS-001-2026-2027-focus-03-p004,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CSBS-001-2026-2027-focus-04-p001,1,yes,source-reference-v1,States at least six additional technical electives totaling at least eighteen hours.
+Q08,UIUC-CSBS-001-2026-2027-focus-04-p002,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CSBS-001-2026-2027-focus-04-p003,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CSBS-001-2026-2027-focus-05-p001,1,yes,source-reference-v1,States at least six additional technical electives totaling at least eighteen hours.
+Q08,UIUC-CSBS-001-2026-2027-focus-05-p002,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CSBS-001-2026-2027-focus-05-p003,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CSBS-001-2026-2027-focus-06-p001,1,yes,source-reference-v1,States at least six additional technical electives totaling at least eighteen hours.
+Q08,UIUC-CSBS-001-2026-2027-focus-06-p002,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CSBS-001-2026-2027-focus-06-p003,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CSBS-001-2026-2027-focus-07-p001,1,yes,source-reference-v1,States at least six additional technical electives totaling at least eighteen hours.
+Q08,UIUC-CSBS-001-2026-2027-focus-07-p002,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CSBS-001-2026-2027-focus-07-p003,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CSBS-001-2026-2027-focus-08-p001,1,yes,source-reference-v1,States at least six additional technical electives totaling at least eighteen hours.
+Q08,UIUC-CSBS-001-2026-2027-focus-08-p002,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CSBS-001-2026-2027-focus-08-p003,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CS-002-2026-2027-CS124-p001,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CS-002-2026-2027-CS128-p001,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CS-002-2026-2027-CS173-p001,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CS-002-2026-2027-CS222-p001,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CS-002-2026-2027-CS225-p001,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CS-002-2026-2027-CS374-p001,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-CS-002-2026-2027-CS410-p001,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-MATH-003-2026-2027-MATH220-p001,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-MATH-003-2026-2027-MATH221-p001,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-MATH-003-2026-2027-MATH231-p001,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-MATH-003-2026-2027-MATH241-p001,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-MATH-003-2026-2027-MATH257-p001,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-GENED-004-2026-2027-undergraduate-writing-p001,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-GENED-004-2026-2027-undergraduate-writing-p002,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-GENED-004-2026-2027-undergraduate-writing-p003,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-GENED-004-2026-2027-language-p001,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-GENED-004-2026-2027-language-p002,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-GENED-004-2026-2027-language-p003,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q08,UIUC-GENED-004-2026-2027-language-p004,0,no,source-reference-v1,Does not state both technical-elective minimums.
+Q09,UIUC-CSBS-001-2026-2027-graduation-p001,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-CSBS-001-2026-2027-gened-p001,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-CSBS-001-2026-2027-gened-p002,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-CSBS-001-2026-2027-orientation-p001,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-CSBS-001-2026-2027-math-science-p001,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-CSBS-001-2026-2027-math-science-p002,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-CSBS-001-2026-2027-technical-core-p001,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-CSBS-001-2026-2027-advanced-electives-p001,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-CSBS-001-2026-2027-free-electives-p001,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-CSBS-001-2026-2027-technical-elective-rules-p001,1,yes,source-reference-v1,Explicitly permits CS 500-level technical electives only with CS Academic Office permission.
+Q09,UIUC-CSBS-001-2026-2027-technical-elective-rules-p002,0,partial,source-reference-v1,"Supplies the narrower CS 598 special-topics focus-area permission condition, but not the general CS 500-level technical-elective rule."
+Q09,UIUC-CSBS-001-2026-2027-team-project-p001,1,yes,source-reference-v1,Explicitly permits CS 500-level technical electives only with CS Academic Office permission.
+Q09,UIUC-CSBS-001-2026-2027-team-project-p002,0,partial,source-reference-v1,"Supplies the narrower CS 598 special-topics focus-area permission condition, but not the general CS 500-level technical-elective rule."
+Q09,UIUC-CSBS-001-2026-2027-team-project-p003,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-CSBS-001-2026-2027-focus-01-p001,1,yes,source-reference-v1,Explicitly permits CS 500-level technical electives only with CS Academic Office permission.
+Q09,UIUC-CSBS-001-2026-2027-focus-01-p002,0,partial,source-reference-v1,"Supplies the narrower CS 598 special-topics focus-area permission condition, but not the general CS 500-level technical-elective rule."
+Q09,UIUC-CSBS-001-2026-2027-focus-01-p003,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-CSBS-001-2026-2027-focus-02-p001,1,yes,source-reference-v1,Explicitly permits CS 500-level technical electives only with CS Academic Office permission.
+Q09,UIUC-CSBS-001-2026-2027-focus-02-p002,0,partial,source-reference-v1,"Supplies the narrower CS 598 special-topics focus-area permission condition, but not the general CS 500-level technical-elective rule."
+Q09,UIUC-CSBS-001-2026-2027-focus-02-p003,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-CSBS-001-2026-2027-focus-03-p001,1,yes,source-reference-v1,Explicitly permits CS 500-level technical electives only with CS Academic Office permission.
+Q09,UIUC-CSBS-001-2026-2027-focus-03-p002,0,partial,source-reference-v1,"Supplies the narrower CS 598 special-topics focus-area permission condition, but not the general CS 500-level technical-elective rule."
+Q09,UIUC-CSBS-001-2026-2027-focus-03-p003,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-CSBS-001-2026-2027-focus-03-p004,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-CSBS-001-2026-2027-focus-04-p001,1,yes,source-reference-v1,Explicitly permits CS 500-level technical electives only with CS Academic Office permission.
+Q09,UIUC-CSBS-001-2026-2027-focus-04-p002,0,partial,source-reference-v1,"Supplies the narrower CS 598 special-topics focus-area permission condition, but not the general CS 500-level technical-elective rule."
+Q09,UIUC-CSBS-001-2026-2027-focus-04-p003,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-CSBS-001-2026-2027-focus-05-p001,1,yes,source-reference-v1,Explicitly permits CS 500-level technical electives only with CS Academic Office permission.
+Q09,UIUC-CSBS-001-2026-2027-focus-05-p002,0,partial,source-reference-v1,"Supplies the narrower CS 598 special-topics focus-area permission condition, but not the general CS 500-level technical-elective rule."
+Q09,UIUC-CSBS-001-2026-2027-focus-05-p003,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-CSBS-001-2026-2027-focus-06-p001,1,yes,source-reference-v1,Explicitly permits CS 500-level technical electives only with CS Academic Office permission.
+Q09,UIUC-CSBS-001-2026-2027-focus-06-p002,0,partial,source-reference-v1,"Supplies the narrower CS 598 special-topics focus-area permission condition, but not the general CS 500-level technical-elective rule."
+Q09,UIUC-CSBS-001-2026-2027-focus-06-p003,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-CSBS-001-2026-2027-focus-07-p001,1,yes,source-reference-v1,Explicitly permits CS 500-level technical electives only with CS Academic Office permission.
+Q09,UIUC-CSBS-001-2026-2027-focus-07-p002,0,partial,source-reference-v1,"Supplies the narrower CS 598 special-topics focus-area permission condition, but not the general CS 500-level technical-elective rule."
+Q09,UIUC-CSBS-001-2026-2027-focus-07-p003,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-CSBS-001-2026-2027-focus-08-p001,1,yes,source-reference-v1,Explicitly permits CS 500-level technical electives only with CS Academic Office permission.
+Q09,UIUC-CSBS-001-2026-2027-focus-08-p002,0,partial,source-reference-v1,"Supplies the narrower CS 598 special-topics focus-area permission condition, but not the general CS 500-level technical-elective rule."
+Q09,UIUC-CSBS-001-2026-2027-focus-08-p003,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-CS-002-2026-2027-CS124-p001,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-CS-002-2026-2027-CS128-p001,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-CS-002-2026-2027-CS173-p001,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-CS-002-2026-2027-CS222-p001,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-CS-002-2026-2027-CS225-p001,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-CS-002-2026-2027-CS374-p001,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-CS-002-2026-2027-CS410-p001,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-MATH-003-2026-2027-MATH220-p001,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-MATH-003-2026-2027-MATH221-p001,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-MATH-003-2026-2027-MATH231-p001,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-MATH-003-2026-2027-MATH241-p001,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-MATH-003-2026-2027-MATH257-p001,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-GENED-004-2026-2027-undergraduate-writing-p001,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-GENED-004-2026-2027-undergraduate-writing-p002,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-GENED-004-2026-2027-undergraduate-writing-p003,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-GENED-004-2026-2027-language-p001,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-GENED-004-2026-2027-language-p002,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-GENED-004-2026-2027-language-p003,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q09,UIUC-GENED-004-2026-2027-language-p004,0,no,source-reference-v1,Does not state the permission condition for CS 500-level technical electives.
+Q10,UIUC-CSBS-001-2026-2027-graduation-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CSBS-001-2026-2027-gened-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CSBS-001-2026-2027-gened-p002,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CSBS-001-2026-2027-orientation-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CSBS-001-2026-2027-math-science-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CSBS-001-2026-2027-math-science-p002,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CSBS-001-2026-2027-technical-core-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CSBS-001-2026-2027-advanced-electives-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CSBS-001-2026-2027-free-electives-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CSBS-001-2026-2027-technical-elective-rules-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CSBS-001-2026-2027-technical-elective-rules-p002,1,yes,source-reference-v1,States at least three courses from one focus area and allows the team-project course to count.
+Q10,UIUC-CSBS-001-2026-2027-team-project-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CSBS-001-2026-2027-team-project-p002,1,yes,source-reference-v1,States at least three courses from one focus area and allows the team-project course to count.
+Q10,UIUC-CSBS-001-2026-2027-team-project-p003,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CSBS-001-2026-2027-focus-01-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CSBS-001-2026-2027-focus-01-p002,1,yes,source-reference-v1,States at least three courses from one focus area and allows the team-project course to count.
+Q10,UIUC-CSBS-001-2026-2027-focus-01-p003,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CSBS-001-2026-2027-focus-02-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CSBS-001-2026-2027-focus-02-p002,1,yes,source-reference-v1,States at least three courses from one focus area and allows the team-project course to count.
+Q10,UIUC-CSBS-001-2026-2027-focus-02-p003,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CSBS-001-2026-2027-focus-03-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CSBS-001-2026-2027-focus-03-p002,1,yes,source-reference-v1,States at least three courses from one focus area and allows the team-project course to count.
+Q10,UIUC-CSBS-001-2026-2027-focus-03-p003,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CSBS-001-2026-2027-focus-03-p004,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CSBS-001-2026-2027-focus-04-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CSBS-001-2026-2027-focus-04-p002,1,yes,source-reference-v1,States at least three courses from one focus area and allows the team-project course to count.
+Q10,UIUC-CSBS-001-2026-2027-focus-04-p003,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CSBS-001-2026-2027-focus-05-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CSBS-001-2026-2027-focus-05-p002,1,yes,source-reference-v1,States at least three courses from one focus area and allows the team-project course to count.
+Q10,UIUC-CSBS-001-2026-2027-focus-05-p003,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CSBS-001-2026-2027-focus-06-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CSBS-001-2026-2027-focus-06-p002,1,yes,source-reference-v1,States at least three courses from one focus area and allows the team-project course to count.
+Q10,UIUC-CSBS-001-2026-2027-focus-06-p003,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CSBS-001-2026-2027-focus-07-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CSBS-001-2026-2027-focus-07-p002,1,yes,source-reference-v1,States at least three courses from one focus area and allows the team-project course to count.
+Q10,UIUC-CSBS-001-2026-2027-focus-07-p003,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CSBS-001-2026-2027-focus-08-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CSBS-001-2026-2027-focus-08-p002,1,yes,source-reference-v1,States at least three courses from one focus area and allows the team-project course to count.
+Q10,UIUC-CSBS-001-2026-2027-focus-08-p003,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CS-002-2026-2027-CS124-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CS-002-2026-2027-CS128-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CS-002-2026-2027-CS173-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CS-002-2026-2027-CS222-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CS-002-2026-2027-CS225-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CS-002-2026-2027-CS374-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-CS-002-2026-2027-CS410-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-MATH-003-2026-2027-MATH220-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-MATH-003-2026-2027-MATH221-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-MATH-003-2026-2027-MATH231-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-MATH-003-2026-2027-MATH241-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-MATH-003-2026-2027-MATH257-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-GENED-004-2026-2027-undergraduate-writing-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-GENED-004-2026-2027-undergraduate-writing-p002,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-GENED-004-2026-2027-undergraduate-writing-p003,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-GENED-004-2026-2027-language-p001,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-GENED-004-2026-2027-language-p002,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-GENED-004-2026-2027-language-p003,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q10,UIUC-GENED-004-2026-2027-language-p004,0,no,source-reference-v1,Does not state both the focus-area count and the team-project allowance.
+Q11,UIUC-CSBS-001-2026-2027-graduation-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-gened-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-gened-p002,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-orientation-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-math-science-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-math-science-p002,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-technical-core-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-advanced-electives-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-free-electives-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-technical-elective-rules-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-technical-elective-rules-p002,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-team-project-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-team-project-p002,1,yes,source-reference-v1,The team-project list explicitly restricts CS 425 to the four-hour section.
+Q11,UIUC-CSBS-001-2026-2027-team-project-p003,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-focus-01-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-focus-01-p002,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-focus-01-p003,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-focus-02-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-focus-02-p002,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-focus-02-p003,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-focus-03-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-focus-03-p002,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-focus-03-p003,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-focus-03-p004,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-focus-04-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-focus-04-p002,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-focus-04-p003,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-focus-05-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-focus-05-p002,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-focus-05-p003,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-focus-06-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-focus-06-p002,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-focus-06-p003,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-focus-07-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-focus-07-p002,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-focus-07-p003,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-focus-08-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-focus-08-p002,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CSBS-001-2026-2027-focus-08-p003,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CS-002-2026-2027-CS124-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CS-002-2026-2027-CS128-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CS-002-2026-2027-CS173-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CS-002-2026-2027-CS222-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CS-002-2026-2027-CS225-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CS-002-2026-2027-CS374-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-CS-002-2026-2027-CS410-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-MATH-003-2026-2027-MATH220-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-MATH-003-2026-2027-MATH221-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-MATH-003-2026-2027-MATH231-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-MATH-003-2026-2027-MATH241-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-MATH-003-2026-2027-MATH257-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-GENED-004-2026-2027-undergraduate-writing-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-GENED-004-2026-2027-undergraduate-writing-p002,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-GENED-004-2026-2027-undergraduate-writing-p003,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-GENED-004-2026-2027-language-p001,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-GENED-004-2026-2027-language-p002,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-GENED-004-2026-2027-language-p003,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q11,UIUC-GENED-004-2026-2027-language-p004,0,no,source-reference-v1,Does not state the CS 425 section-hour restriction for the team-project requirement.
+Q12,UIUC-CSBS-001-2026-2027-graduation-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-gened-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-gened-p002,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-orientation-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-math-science-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-math-science-p002,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-technical-core-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-advanced-electives-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-free-electives-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-technical-elective-rules-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-technical-elective-rules-p002,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-team-project-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-team-project-p002,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-team-project-p003,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-focus-01-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-focus-01-p002,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-focus-01-p003,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-focus-02-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-focus-02-p002,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-focus-02-p003,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-focus-03-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-focus-03-p002,1,yes,source-reference-v1,Lists CS 410 under Intelligence and Big Data.
+Q12,UIUC-CSBS-001-2026-2027-focus-03-p003,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-focus-03-p004,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-focus-04-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-focus-04-p002,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-focus-04-p003,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-focus-05-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-focus-05-p002,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-focus-05-p003,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-focus-06-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-focus-06-p002,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-focus-06-p003,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-focus-07-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-focus-07-p002,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-focus-07-p003,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-focus-08-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-focus-08-p002,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CSBS-001-2026-2027-focus-08-p003,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CS-002-2026-2027-CS124-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CS-002-2026-2027-CS128-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CS-002-2026-2027-CS173-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CS-002-2026-2027-CS222-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CS-002-2026-2027-CS225-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CS-002-2026-2027-CS374-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-CS-002-2026-2027-CS410-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-MATH-003-2026-2027-MATH220-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-MATH-003-2026-2027-MATH221-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-MATH-003-2026-2027-MATH231-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-MATH-003-2026-2027-MATH241-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-MATH-003-2026-2027-MATH257-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-GENED-004-2026-2027-undergraduate-writing-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-GENED-004-2026-2027-undergraduate-writing-p002,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-GENED-004-2026-2027-undergraduate-writing-p003,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-GENED-004-2026-2027-language-p001,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-GENED-004-2026-2027-language-p002,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-GENED-004-2026-2027-language-p003,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q12,UIUC-GENED-004-2026-2027-language-p004,0,no,source-reference-v1,Does not place CS 410 in that focus area.
+Q13,UIUC-CSBS-001-2026-2027-graduation-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-gened-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-gened-p002,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-orientation-p001,1,yes,source-reference-v1,Explicitly describes CS 100 as highly recommended and optional.
+Q13,UIUC-CSBS-001-2026-2027-math-science-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-math-science-p002,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-technical-core-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-advanced-electives-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-free-electives-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-technical-elective-rules-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-technical-elective-rules-p002,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-team-project-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-team-project-p002,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-team-project-p003,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-focus-01-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-focus-01-p002,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-focus-01-p003,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-focus-02-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-focus-02-p002,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-focus-02-p003,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-focus-03-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-focus-03-p002,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-focus-03-p003,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-focus-03-p004,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-focus-04-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-focus-04-p002,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-focus-04-p003,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-focus-05-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-focus-05-p002,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-focus-05-p003,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-focus-06-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-focus-06-p002,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-focus-06-p003,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-focus-07-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-focus-07-p002,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-focus-07-p003,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-focus-08-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-focus-08-p002,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CSBS-001-2026-2027-focus-08-p003,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CS-002-2026-2027-CS124-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CS-002-2026-2027-CS128-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CS-002-2026-2027-CS173-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CS-002-2026-2027-CS222-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CS-002-2026-2027-CS225-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CS-002-2026-2027-CS374-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-CS-002-2026-2027-CS410-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-MATH-003-2026-2027-MATH220-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-MATH-003-2026-2027-MATH221-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-MATH-003-2026-2027-MATH231-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-MATH-003-2026-2027-MATH241-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-MATH-003-2026-2027-MATH257-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-GENED-004-2026-2027-undergraduate-writing-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-GENED-004-2026-2027-undergraduate-writing-p002,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-GENED-004-2026-2027-undergraduate-writing-p003,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-GENED-004-2026-2027-language-p001,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-GENED-004-2026-2027-language-p002,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-GENED-004-2026-2027-language-p003,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q13,UIUC-GENED-004-2026-2027-language-p004,0,no,source-reference-v1,Does not state whether CS 100 is optional.
+Q14,UIUC-CSBS-001-2026-2027-graduation-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-gened-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-gened-p002,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-orientation-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-math-science-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-math-science-p002,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-technical-core-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-advanced-electives-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-free-electives-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-technical-elective-rules-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-technical-elective-rules-p002,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-team-project-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-team-project-p002,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-team-project-p003,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-focus-01-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-focus-01-p002,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-focus-01-p003,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-focus-02-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-focus-02-p002,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-focus-02-p003,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-focus-03-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-focus-03-p002,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-focus-03-p003,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-focus-03-p004,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-focus-04-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-focus-04-p002,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-focus-04-p003,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-focus-05-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-focus-05-p002,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-focus-05-p003,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-focus-06-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-focus-06-p002,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-focus-06-p003,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-focus-07-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-focus-07-p002,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-focus-07-p003,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-focus-08-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-focus-08-p002,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CSBS-001-2026-2027-focus-08-p003,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CS-002-2026-2027-CS124-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CS-002-2026-2027-CS128-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CS-002-2026-2027-CS173-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CS-002-2026-2027-CS222-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CS-002-2026-2027-CS225-p001,1,yes,source-reference-v1,Provides the CS 225 prerequisite alternatives for both programming and discrete mathematics.
+Q14,UIUC-CS-002-2026-2027-CS374-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-CS-002-2026-2027-CS410-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-MATH-003-2026-2027-MATH220-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-MATH-003-2026-2027-MATH221-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-MATH-003-2026-2027-MATH231-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-MATH-003-2026-2027-MATH241-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-MATH-003-2026-2027-MATH257-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-GENED-004-2026-2027-undergraduate-writing-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-GENED-004-2026-2027-undergraduate-writing-p002,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-GENED-004-2026-2027-undergraduate-writing-p003,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-GENED-004-2026-2027-language-p001,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-GENED-004-2026-2027-language-p002,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-GENED-004-2026-2027-language-p003,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q14,UIUC-GENED-004-2026-2027-language-p004,0,no,source-reference-v1,Does not state prerequisites for CS 225 itself.
+Q15,UIUC-CSBS-001-2026-2027-graduation-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-gened-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-gened-p002,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-orientation-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-math-science-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-math-science-p002,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-technical-core-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-advanced-electives-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-free-electives-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-technical-elective-rules-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-technical-elective-rules-p002,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-team-project-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-team-project-p002,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-team-project-p003,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-focus-01-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-focus-01-p002,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-focus-01-p003,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-focus-02-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-focus-02-p002,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-focus-02-p003,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-focus-03-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-focus-03-p002,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-focus-03-p003,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-focus-03-p004,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-focus-04-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-focus-04-p002,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-focus-04-p003,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-focus-05-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-focus-05-p002,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-focus-05-p003,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-focus-06-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-focus-06-p002,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-focus-06-p003,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-focus-07-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-focus-07-p002,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-focus-07-p003,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-focus-08-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-focus-08-p002,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CSBS-001-2026-2027-focus-08-p003,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CS-002-2026-2027-CS124-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CS-002-2026-2027-CS128-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CS-002-2026-2027-CS173-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CS-002-2026-2027-CS222-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CS-002-2026-2027-CS225-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-CS-002-2026-2027-CS374-p001,1,yes,source-reference-v1,"States CS 374 prerequisites: one of CS 173 or MATH 213, plus CS 225."
+Q15,UIUC-CS-002-2026-2027-CS410-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-MATH-003-2026-2027-MATH220-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-MATH-003-2026-2027-MATH221-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-MATH-003-2026-2027-MATH231-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-MATH-003-2026-2027-MATH241-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-MATH-003-2026-2027-MATH257-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-GENED-004-2026-2027-undergraduate-writing-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-GENED-004-2026-2027-undergraduate-writing-p002,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-GENED-004-2026-2027-undergraduate-writing-p003,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-GENED-004-2026-2027-language-p001,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-GENED-004-2026-2027-language-p002,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-GENED-004-2026-2027-language-p003,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q15,UIUC-GENED-004-2026-2027-language-p004,0,no,source-reference-v1,Does not state prerequisites for CS 374 itself.
+Q16,UIUC-CSBS-001-2026-2027-graduation-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-gened-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-gened-p002,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-orientation-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-math-science-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-math-science-p002,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-technical-core-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-advanced-electives-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-free-electives-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-technical-elective-rules-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-technical-elective-rules-p002,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-team-project-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-team-project-p002,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-team-project-p003,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-focus-01-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-focus-01-p002,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-focus-01-p003,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-focus-02-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-focus-02-p002,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-focus-02-p003,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-focus-03-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-focus-03-p002,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-focus-03-p003,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-focus-03-p004,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-focus-04-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-focus-04-p002,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-focus-04-p003,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-focus-05-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-focus-05-p002,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-focus-05-p003,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-focus-06-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-focus-06-p002,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-focus-06-p003,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-focus-07-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-focus-07-p002,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-focus-07-p003,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-focus-08-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-focus-08-p002,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CSBS-001-2026-2027-focus-08-p003,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CS-002-2026-2027-CS124-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CS-002-2026-2027-CS128-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CS-002-2026-2027-CS173-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CS-002-2026-2027-CS222-p001,1,yes,source-reference-v1,Allows credit or concurrent registration in CS 225 and also requires CS 128.
+Q16,UIUC-CS-002-2026-2027-CS225-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CS-002-2026-2027-CS374-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-CS-002-2026-2027-CS410-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-MATH-003-2026-2027-MATH220-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-MATH-003-2026-2027-MATH221-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-MATH-003-2026-2027-MATH231-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-MATH-003-2026-2027-MATH241-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-MATH-003-2026-2027-MATH257-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-GENED-004-2026-2027-undergraduate-writing-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-GENED-004-2026-2027-undergraduate-writing-p002,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-GENED-004-2026-2027-undergraduate-writing-p003,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-GENED-004-2026-2027-language-p001,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-GENED-004-2026-2027-language-p002,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-GENED-004-2026-2027-language-p003,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q16,UIUC-GENED-004-2026-2027-language-p004,0,no,source-reference-v1,Does not state CS 222 concurrent-registration and prerequisite conditions.
+Q17,UIUC-CSBS-001-2026-2027-graduation-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-gened-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-gened-p002,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-orientation-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-math-science-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-math-science-p002,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-technical-core-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-advanced-electives-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-free-electives-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-technical-elective-rules-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-technical-elective-rules-p002,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-team-project-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-team-project-p002,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-team-project-p003,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-focus-01-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-focus-01-p002,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-focus-01-p003,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-focus-02-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-focus-02-p002,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-focus-02-p003,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-focus-03-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-focus-03-p002,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-focus-03-p003,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-focus-03-p004,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-focus-04-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-focus-04-p002,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-focus-04-p003,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-focus-05-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-focus-05-p002,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-focus-05-p003,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-focus-06-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-focus-06-p002,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-focus-06-p003,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-focus-07-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-focus-07-p002,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-focus-07-p003,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-focus-08-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-focus-08-p002,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CSBS-001-2026-2027-focus-08-p003,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CS-002-2026-2027-CS124-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CS-002-2026-2027-CS128-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CS-002-2026-2027-CS173-p001,1,yes,source-reference-v1,Explicitly denies credit for both CS 173 and MATH 213.
+Q17,UIUC-CS-002-2026-2027-CS222-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CS-002-2026-2027-CS225-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CS-002-2026-2027-CS374-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-CS-002-2026-2027-CS410-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-MATH-003-2026-2027-MATH220-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-MATH-003-2026-2027-MATH221-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-MATH-003-2026-2027-MATH231-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-MATH-003-2026-2027-MATH241-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-MATH-003-2026-2027-MATH257-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-GENED-004-2026-2027-undergraduate-writing-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-GENED-004-2026-2027-undergraduate-writing-p002,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-GENED-004-2026-2027-undergraduate-writing-p003,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-GENED-004-2026-2027-language-p001,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-GENED-004-2026-2027-language-p002,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-GENED-004-2026-2027-language-p003,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q17,UIUC-GENED-004-2026-2027-language-p004,0,no,source-reference-v1,Does not state the CS 173/MATH 213 duplicate-credit restriction.
+Q18,UIUC-CSBS-001-2026-2027-graduation-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-gened-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-gened-p002,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-orientation-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-math-science-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-math-science-p002,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-technical-core-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-advanced-electives-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-free-electives-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-technical-elective-rules-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-technical-elective-rules-p002,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-team-project-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-team-project-p002,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-team-project-p003,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-focus-01-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-focus-01-p002,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-focus-01-p003,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-focus-02-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-focus-02-p002,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-focus-02-p003,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-focus-03-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-focus-03-p002,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-focus-03-p003,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-focus-03-p004,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-focus-04-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-focus-04-p002,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-focus-04-p003,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-focus-05-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-focus-05-p002,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-focus-05-p003,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-focus-06-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-focus-06-p002,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-focus-06-p003,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-focus-07-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-focus-07-p002,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-focus-07-p003,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-focus-08-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-focus-08-p002,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CSBS-001-2026-2027-focus-08-p003,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CS-002-2026-2027-CS124-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CS-002-2026-2027-CS128-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CS-002-2026-2027-CS173-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CS-002-2026-2027-CS222-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CS-002-2026-2027-CS225-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CS-002-2026-2027-CS374-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-CS-002-2026-2027-CS410-p001,1,yes,source-reference-v1,"Describes CS 410 topics, including text analysis and retrieval models."
+Q18,UIUC-MATH-003-2026-2027-MATH220-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-MATH-003-2026-2027-MATH221-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-MATH-003-2026-2027-MATH231-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-MATH-003-2026-2027-MATH241-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-MATH-003-2026-2027-MATH257-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-GENED-004-2026-2027-undergraduate-writing-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-GENED-004-2026-2027-undergraduate-writing-p002,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-GENED-004-2026-2027-undergraduate-writing-p003,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-GENED-004-2026-2027-language-p001,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-GENED-004-2026-2027-language-p002,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-GENED-004-2026-2027-language-p003,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q18,UIUC-GENED-004-2026-2027-language-p004,0,no,source-reference-v1,Does not describe the content of CS 410 itself.
+Q19,UIUC-CSBS-001-2026-2027-graduation-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-gened-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-gened-p002,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-orientation-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-math-science-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-math-science-p002,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-technical-core-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-advanced-electives-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-free-electives-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-technical-elective-rules-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-technical-elective-rules-p002,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-team-project-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-team-project-p002,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-team-project-p003,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-focus-01-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-focus-01-p002,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-focus-01-p003,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-focus-02-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-focus-02-p002,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-focus-02-p003,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-focus-03-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-focus-03-p002,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-focus-03-p003,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-focus-03-p004,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-focus-04-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-focus-04-p002,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-focus-04-p003,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-focus-05-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-focus-05-p002,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-focus-05-p003,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-focus-06-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-focus-06-p002,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-focus-06-p003,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-focus-07-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-focus-07-p002,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-focus-07-p003,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-focus-08-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-focus-08-p002,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CSBS-001-2026-2027-focus-08-p003,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CS-002-2026-2027-CS124-p001,1,yes,source-reference-v1,States three years of high-school mathematics or MATH 112 for CS 124.
+Q19,UIUC-CS-002-2026-2027-CS128-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CS-002-2026-2027-CS173-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CS-002-2026-2027-CS222-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CS-002-2026-2027-CS225-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CS-002-2026-2027-CS374-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-CS-002-2026-2027-CS410-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-MATH-003-2026-2027-MATH220-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-MATH-003-2026-2027-MATH221-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-MATH-003-2026-2027-MATH231-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-MATH-003-2026-2027-MATH241-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-MATH-003-2026-2027-MATH257-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-GENED-004-2026-2027-undergraduate-writing-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-GENED-004-2026-2027-undergraduate-writing-p002,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-GENED-004-2026-2027-undergraduate-writing-p003,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-GENED-004-2026-2027-language-p001,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-GENED-004-2026-2027-language-p002,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-GENED-004-2026-2027-language-p003,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q19,UIUC-GENED-004-2026-2027-language-p004,0,no,source-reference-v1,Does not state the mathematics prerequisite for CS 124.
+Q20,UIUC-CSBS-001-2026-2027-graduation-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-gened-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-gened-p002,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-orientation-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-math-science-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-math-science-p002,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-technical-core-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-advanced-electives-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-free-electives-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-technical-elective-rules-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-technical-elective-rules-p002,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-team-project-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-team-project-p002,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-team-project-p003,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-focus-01-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-focus-01-p002,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-focus-01-p003,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-focus-02-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-focus-02-p002,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-focus-02-p003,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-focus-03-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-focus-03-p002,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-focus-03-p003,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-focus-03-p004,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-focus-04-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-focus-04-p002,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-focus-04-p003,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-focus-05-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-focus-05-p002,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-focus-05-p003,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-focus-06-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-focus-06-p002,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-focus-06-p003,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-focus-07-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-focus-07-p002,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-focus-07-p003,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-focus-08-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-focus-08-p002,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CSBS-001-2026-2027-focus-08-p003,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CS-002-2026-2027-CS124-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CS-002-2026-2027-CS128-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CS-002-2026-2027-CS173-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CS-002-2026-2027-CS222-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CS-002-2026-2027-CS225-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CS-002-2026-2027-CS374-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-CS-002-2026-2027-CS410-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-MATH-003-2026-2027-MATH220-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-MATH-003-2026-2027-MATH221-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-MATH-003-2026-2027-MATH231-p001,1,yes,source-reference-v1,States MATH 220 or MATH 221 as the MATH 231 prerequisite.
+Q20,UIUC-MATH-003-2026-2027-MATH241-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-MATH-003-2026-2027-MATH257-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-GENED-004-2026-2027-undergraduate-writing-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-GENED-004-2026-2027-undergraduate-writing-p002,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-GENED-004-2026-2027-undergraduate-writing-p003,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-GENED-004-2026-2027-language-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-GENED-004-2026-2027-language-p002,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-GENED-004-2026-2027-language-p003,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q20,UIUC-GENED-004-2026-2027-language-p004,0,no,source-reference-v1,Does not state the prerequisite for MATH 231 itself.
+Q21,UIUC-CSBS-001-2026-2027-graduation-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-gened-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-gened-p002,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-orientation-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-math-science-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-math-science-p002,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-technical-core-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-advanced-electives-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-free-electives-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-technical-elective-rules-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-technical-elective-rules-p002,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-team-project-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-team-project-p002,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-team-project-p003,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-focus-01-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-focus-01-p002,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-focus-01-p003,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-focus-02-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-focus-02-p002,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-focus-02-p003,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-focus-03-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-focus-03-p002,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-focus-03-p003,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-focus-03-p004,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-focus-04-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-focus-04-p002,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-focus-04-p003,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-focus-05-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-focus-05-p002,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-focus-05-p003,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-focus-06-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-focus-06-p002,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-focus-06-p003,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-focus-07-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-focus-07-p002,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-focus-07-p003,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-focus-08-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-focus-08-p002,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CSBS-001-2026-2027-focus-08-p003,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CS-002-2026-2027-CS124-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CS-002-2026-2027-CS128-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CS-002-2026-2027-CS173-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CS-002-2026-2027-CS222-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CS-002-2026-2027-CS225-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CS-002-2026-2027-CS374-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-CS-002-2026-2027-CS410-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-MATH-003-2026-2027-MATH220-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-MATH-003-2026-2027-MATH221-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-MATH-003-2026-2027-MATH231-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-MATH-003-2026-2027-MATH241-p001,1,yes,source-reference-v1,States MATH 231 as the MATH 241 prerequisite.
+Q21,UIUC-MATH-003-2026-2027-MATH257-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-GENED-004-2026-2027-undergraduate-writing-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-GENED-004-2026-2027-undergraduate-writing-p002,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-GENED-004-2026-2027-undergraduate-writing-p003,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-GENED-004-2026-2027-language-p001,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-GENED-004-2026-2027-language-p002,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-GENED-004-2026-2027-language-p003,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q21,UIUC-GENED-004-2026-2027-language-p004,0,no,source-reference-v1,Does not state the prerequisite for MATH 241 itself.
+Q22,UIUC-CSBS-001-2026-2027-graduation-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-gened-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-gened-p002,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-orientation-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-math-science-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-math-science-p002,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-technical-core-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-advanced-electives-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-free-electives-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-technical-elective-rules-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-technical-elective-rules-p002,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-team-project-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-team-project-p002,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-team-project-p003,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-focus-01-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-focus-01-p002,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-focus-01-p003,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-focus-02-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-focus-02-p002,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-focus-02-p003,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-focus-03-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-focus-03-p002,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-focus-03-p003,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-focus-03-p004,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-focus-04-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-focus-04-p002,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-focus-04-p003,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-focus-05-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-focus-05-p002,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-focus-05-p003,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-focus-06-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-focus-06-p002,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-focus-06-p003,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-focus-07-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-focus-07-p002,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-focus-07-p003,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-focus-08-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-focus-08-p002,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CSBS-001-2026-2027-focus-08-p003,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CS-002-2026-2027-CS124-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CS-002-2026-2027-CS128-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CS-002-2026-2027-CS173-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CS-002-2026-2027-CS222-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CS-002-2026-2027-CS225-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CS-002-2026-2027-CS374-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-CS-002-2026-2027-CS410-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-MATH-003-2026-2027-MATH220-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-MATH-003-2026-2027-MATH221-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-MATH-003-2026-2027-MATH231-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-MATH-003-2026-2027-MATH241-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-MATH-003-2026-2027-MATH257-p001,1,yes,source-reference-v1,"States MATH 220 or MATH 221, plus CS 101 or equivalent programming experience."
+Q22,UIUC-GENED-004-2026-2027-undergraduate-writing-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-GENED-004-2026-2027-undergraduate-writing-p002,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-GENED-004-2026-2027-undergraduate-writing-p003,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-GENED-004-2026-2027-language-p001,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-GENED-004-2026-2027-language-p002,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-GENED-004-2026-2027-language-p003,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q22,UIUC-GENED-004-2026-2027-language-p004,0,no,source-reference-v1,Does not state the calculus and programming prerequisites for MATH 257.
+Q23,UIUC-CSBS-001-2026-2027-graduation-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-gened-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-gened-p002,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-orientation-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-math-science-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-math-science-p002,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-technical-core-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-advanced-electives-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-free-electives-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-technical-elective-rules-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-technical-elective-rules-p002,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-team-project-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-team-project-p002,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-team-project-p003,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-focus-01-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-focus-01-p002,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-focus-01-p003,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-focus-02-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-focus-02-p002,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-focus-02-p003,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-focus-03-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-focus-03-p002,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-focus-03-p003,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-focus-03-p004,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-focus-04-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-focus-04-p002,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-focus-04-p003,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-focus-05-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-focus-05-p002,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-focus-05-p003,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-focus-06-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-focus-06-p002,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-focus-06-p003,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-focus-07-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-focus-07-p002,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-focus-07-p003,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-focus-08-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-focus-08-p002,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CSBS-001-2026-2027-focus-08-p003,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CS-002-2026-2027-CS124-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CS-002-2026-2027-CS128-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CS-002-2026-2027-CS173-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CS-002-2026-2027-CS222-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CS-002-2026-2027-CS225-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CS-002-2026-2027-CS374-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-CS-002-2026-2027-CS410-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-MATH-003-2026-2027-MATH220-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-MATH-003-2026-2027-MATH221-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-MATH-003-2026-2027-MATH231-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-MATH-003-2026-2027-MATH241-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-MATH-003-2026-2027-MATH257-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-GENED-004-2026-2027-undergraduate-writing-p001,1,yes,source-reference-v1,Lists the Rhetoric and Communication coursework routes for Composition I.
+Q23,UIUC-GENED-004-2026-2027-undergraduate-writing-p002,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-GENED-004-2026-2027-undergraduate-writing-p003,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-GENED-004-2026-2027-language-p001,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-GENED-004-2026-2027-language-p002,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-GENED-004-2026-2027-language-p003,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q23,UIUC-GENED-004-2026-2027-language-p004,0,no,source-reference-v1,Does not list the Composition I coursework pathways.
+Q24,UIUC-CSBS-001-2026-2027-graduation-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-gened-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-gened-p002,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-orientation-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-math-science-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-math-science-p002,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-technical-core-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-advanced-electives-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-free-electives-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-technical-elective-rules-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-technical-elective-rules-p002,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-team-project-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-team-project-p002,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-team-project-p003,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-focus-01-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-focus-01-p002,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-focus-01-p003,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-focus-02-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-focus-02-p002,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-focus-02-p003,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-focus-03-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-focus-03-p002,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-focus-03-p003,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-focus-03-p004,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-focus-04-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-focus-04-p002,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-focus-04-p003,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-focus-05-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-focus-05-p002,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-focus-05-p003,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-focus-06-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-focus-06-p002,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-focus-06-p003,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-focus-07-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-focus-07-p002,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-focus-07-p003,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-focus-08-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-focus-08-p002,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CSBS-001-2026-2027-focus-08-p003,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CS-002-2026-2027-CS124-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CS-002-2026-2027-CS128-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CS-002-2026-2027-CS173-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CS-002-2026-2027-CS222-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CS-002-2026-2027-CS225-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CS-002-2026-2027-CS374-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-CS-002-2026-2027-CS410-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-MATH-003-2026-2027-MATH220-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-MATH-003-2026-2027-MATH221-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-MATH-003-2026-2027-MATH231-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-MATH-003-2026-2027-MATH241-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-MATH-003-2026-2027-MATH257-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-GENED-004-2026-2027-undergraduate-writing-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-GENED-004-2026-2027-undergraduate-writing-p002,1,yes,source-reference-v1,"States ESL 111 and 112, or ESL 115, for students mandated to take EPT and assigned ESL placement."
+Q24,UIUC-GENED-004-2026-2027-undergraduate-writing-p003,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-GENED-004-2026-2027-language-p001,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-GENED-004-2026-2027-language-p002,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-GENED-004-2026-2027-language-p003,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q24,UIUC-GENED-004-2026-2027-language-p004,0,no,source-reference-v1,Does not state the EPT/ESL-placement coursework routes.
+Q25,UIUC-CSBS-001-2026-2027-graduation-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-gened-p001,0,partial,source-reference-v1,"Begins the degree language requirement at the third-semester level, but does not state the high-school third-year equivalence."
+Q25,UIUC-CSBS-001-2026-2027-gened-p002,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-orientation-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-math-science-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-math-science-p002,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-technical-core-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-advanced-electives-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-free-electives-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-technical-elective-rules-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-technical-elective-rules-p002,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-team-project-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-team-project-p002,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-team-project-p003,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-focus-01-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-focus-01-p002,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-focus-01-p003,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-focus-02-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-focus-02-p002,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-focus-02-p003,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-focus-03-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-focus-03-p002,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-focus-03-p003,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-focus-03-p004,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-focus-04-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-focus-04-p002,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-focus-04-p003,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-focus-05-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-focus-05-p002,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-focus-05-p003,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-focus-06-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-focus-06-p002,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-focus-06-p003,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-focus-07-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-focus-07-p002,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-focus-07-p003,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-focus-08-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-focus-08-p002,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CSBS-001-2026-2027-focus-08-p003,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CS-002-2026-2027-CS124-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CS-002-2026-2027-CS128-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CS-002-2026-2027-CS173-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CS-002-2026-2027-CS222-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CS-002-2026-2027-CS225-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CS-002-2026-2027-CS374-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-CS-002-2026-2027-CS410-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-MATH-003-2026-2027-MATH220-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-MATH-003-2026-2027-MATH221-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-MATH-003-2026-2027-MATH231-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-MATH-003-2026-2027-MATH241-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-MATH-003-2026-2027-MATH257-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-GENED-004-2026-2027-undergraduate-writing-p001,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-GENED-004-2026-2027-undergraduate-writing-p002,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-GENED-004-2026-2027-undergraduate-writing-p003,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-GENED-004-2026-2027-language-p001,1,yes,source-reference-v1,Explicitly accepts successful completion of the third high-school year of a language other than English under the campus third-level requirement.
+Q25,UIUC-GENED-004-2026-2027-language-p002,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-GENED-004-2026-2027-language-p003,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.
+Q25,UIUC-GENED-004-2026-2027-language-p004,0,no,source-reference-v1,Does not state the third-year high-school-language completion route for the campus requirement.

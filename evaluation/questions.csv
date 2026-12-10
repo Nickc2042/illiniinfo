@@ -1,1 +1,26 @@
 query_id,question,degree_program,catalog_year,split,notes
+Q01,How many total credit hours do I need to graduate with the Grainger CS BS?,Grainger Computer Science BS,2026-2027,eval,Constructed in-corpus question; provisional source-derived reference; team review pending.
+Q02,"What is the minimum technical GPA for CS, and which subjects are included?",Grainger Computer Science BS,2026-2027,eval,Constructed in-corpus question; provisional source-derived reference; team review pending.
+Q03,How many upper-division hours are required for graduation?,Grainger Computer Science BS,2026-2027,eval,Constructed in-corpus question; provisional source-derived reference; team review pending.
+Q04,"Can I substitute MATH 220 for MATH 221, and how many of its five hours count toward the CS degree?",Grainger Computer Science BS,2026-2027,eval,Constructed in-corpus question; provisional source-derived reference; team review pending.
+Q05,Which linear algebra courses can satisfy the foundational mathematics requirement?,Grainger Computer Science BS,2026-2027,eval,Constructed in-corpus question; provisional source-derived reference; team review pending.
+Q06,"If I use ASTR 121 as my science elective, can other 100-level astronomy classes also count as free electives?",Grainger Computer Science BS,2026-2027,eval,Constructed in-corpus question; provisional source-derived reference; team review pending.
+Q07,What is the minimum number of advanced electives and their combined credit hours?,Grainger Computer Science BS,2026-2027,eval,Constructed in-corpus question; provisional source-derived reference; team review pending.
+Q08,How many additional technical electives and technical-elective hours does the CS degree require?,Grainger Computer Science BS,2026-2027,eval,Constructed in-corpus question; provisional source-derived reference; team review pending.
+Q09,"Can a 500-level CS course count as a technical elective, or do I need permission?",Grainger Computer Science BS,2026-2027,eval,Constructed in-corpus question; provisional source-derived reference; team review pending.
+Q10,"How many technical electives must share one focus area, and can the team-project course be one of them?",Grainger Computer Science BS,2026-2027,eval,Constructed in-corpus question; provisional source-derived reference; team review pending.
+Q11,Does CS 425 meet the team-project requirement if I take the three-hour section?,Grainger Computer Science BS,2026-2027,eval,Constructed in-corpus question; provisional source-derived reference; team review pending.
+Q12,Is CS 410 included in the Intelligence and Big Data focus area?,Grainger Computer Science BS,2026-2027,eval,Constructed in-corpus question; provisional source-derived reference; team review pending.
+Q13,"Is CS 100 orientation mandatory, or is it optional?",Grainger Computer Science BS,2026-2027,eval,Constructed in-corpus question; provisional source-derived reference; team review pending.
+Q14,Which courses satisfy the prerequisites for CS 225?,Grainger Computer Science BS,2026-2027,eval,Constructed in-corpus question; provisional source-derived reference; team review pending.
+Q15,What must I complete before taking CS 374?,Grainger Computer Science BS,2026-2027,eval,Constructed in-corpus question; provisional source-derived reference; team review pending.
+Q16,"May I take CS 222 while I am enrolled in CS 225, and what other prerequisite applies?",Grainger Computer Science BS,2026-2027,eval,Constructed in-corpus question; provisional source-derived reference; team review pending.
+Q17,Can I receive graduation credit for both CS 173 and MATH 213?,Grainger Computer Science BS,2026-2027,eval,Constructed in-corpus question; provisional source-derived reference; team review pending.
+Q18,What topics does CS 410 cover?,Grainger Computer Science BS,2026-2027,eval,Constructed in-corpus question; provisional source-derived reference; team review pending.
+Q19,What mathematics background is needed for CS 124?,Grainger Computer Science BS,2026-2027,eval,Constructed in-corpus question; provisional source-derived reference; team review pending.
+Q20,Which calculus course is required before MATH 231?,Grainger Computer Science BS,2026-2027,eval,Constructed in-corpus question; provisional source-derived reference; team review pending.
+Q21,What is the prerequisite for MATH 241?,Grainger Computer Science BS,2026-2027,eval,Constructed in-corpus question; provisional source-derived reference; team review pending.
+Q22,What calculus and programming preparation do I need for MATH 257?,Grainger Computer Science BS,2026-2027,eval,Constructed in-corpus question; provisional source-derived reference; team review pending.
+Q23,Which Rhetoric or Communication courses can satisfy Composition I?,Grainger Computer Science BS,2026-2027,eval,Constructed in-corpus question; provisional source-derived reference; team review pending.
+Q24,"After an EPT placement into ESL, which courses satisfy the written communication requirement?",Grainger Computer Science BS,2026-2027,eval,Constructed in-corpus question; provisional source-derived reference; team review pending.
+Q25,Can three years of a high-school language satisfy the language requirement for Grainger CS?,Grainger Computer Science BS,2026-2027,eval,Constructed in-corpus question; provisional source-derived reference; team review pending.

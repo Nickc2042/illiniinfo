@@ -41,6 +41,8 @@ The handoff is complete when the workflow has been recorded, consistency is esta
 
 ## Evaluation plan
 
+The [evaluation directory](../evaluation/README.md) now includes a reproducible 25-question source-reference comparison of both unchanged rankers. Questions and passage labels are fixed before scoring. These labels are provisional and need team review; this pilot does not claim completion of the independently reviewed relevance judgments originally planned below.
+
 Draft around 25–30 questions along with the question IDs and context regarding relevant program/year. Use the same corpus, passages, questions and judgment rules for both rankers.
 
 ### Relevance judgments
