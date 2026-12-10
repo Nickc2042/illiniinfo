@@ -1,0 +1,66 @@
+{
+  "code_commit": "c29dea41402a0e578fa41880f5f5d0f50abab8d9",
+  "file_sha256": {
+    "data/documents.json": "f6faa284804700d25a5d695bc2e0468e4ac4d90d0660af20f82be813a17a06eb",
+    "evaluation/evaluate.py": "6c0aa46e7ca2249f4bc3804d907e703773a77a29f809cb155d43117d55f4426e",
+    "evaluation/judgments.csv": "b57de75a3b30f5056163f82295491843de1e7a3a702c767917d15555ea382188",
+    "evaluation/questions.csv": "cd0cf43eb4a0a0c713646727e9c31869c93d2406c7d521fba57ea7a9adfed1b3",
+    "evaluation/settings.json": "7ebb67e346c8803e1125a0145f9ecf13c054b28890eccd6a498746bf2e93c4d0",
+    "src/illiniinfo/indexing.py": "b0f6e7daddbd76fd1a41f5f77ff2328df62333fe6b9248dc5698db0430a48d48",
+    "src/illiniinfo/interface_backend.py": "96895523ec2306dd4b13cd10a67246f2fd153c19755ac8bf37e917e2eff1ef11",
+    "src/illiniinfo/preprocessing.py": "1ea4a672a64e9e8ddd20ac7e8dc0a1a66e92521e489c61948a202d9598eaecb4",
+    "src/illiniinfo/retrieval.py": "2fe9b1d2a4374d16df3845a03dc06ca33692e9b3e186519c5bd1c5bc9a73c81d"
+  },
+  "human_review_status": "pending team review",
+  "judgment_count": 1450,
+  "judgment_status": "provisional source-reference labels",
+  "notes": "Provisional source-reference labels; independent human review pending; no ranker tuning.",
+  "package_versions": {
+    "bm25s": "0.3.17",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "passage_count": 58,
+  "python_version": "3.12.11",
+  "query_count": 25,
+  "ranker_parameters": {
+    "bm25": {
+      "b": 0.75,
+      "delta": 0.5,
+      "idf_method": "lucene",
+      "k1": 1.5,
+      "method": "lucene"
+    },
+    "tfidf": {
+      "analyzer": "word",
+      "binary": false,
+      "decode_error": "strict",
+      "dtype": "<class 'numpy.float64'>",
+      "encoding": "utf-8",
+      "input": "content",
+      "lowercase": true,
+      "max_df": 1.0,
+      "max_features": null,
+      "min_df": 1,
+      "ngram_range": [
+        1,
+        1
+      ],
+      "norm": "l2",
+      "preprocessor": null,
+      "smooth_idf": true,
+      "stop_words": null,
+      "strip_accents": null,
+      "sublinear_tf": false,
+      "token_pattern": "(?u)\\b\\w\\w+\\b",
+      "tokenizer": null,
+      "use_idf": true,
+      "vocabulary": null
+    }
+  },
+  "ranking_policy": "Unchanged application order; request all passages and retain positive scores only. Native library ordering breaks ties.",
+  "record_count": 31,
+  "retrieval_baseline_commit": "f7e683b91fd685fbb0527281479fbf1404379466",
+  "run_id": "reference-v1-41e3ea24bb2a"
+}

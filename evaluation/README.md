@@ -31,13 +31,22 @@ See [the question criteria and expected evidence](reference_notes.md) for passag
 
 ## Results
 
+Run `reference-v1-41e3ea24bb2a`, using the frozen evaluator and dataset at commit `c29dea41402a0e578fa41880f5f5d0f50abab8d9`:
+
+| System | Questions | Precision@5 | MRR (full returned ranking) | Hit@5 | Oracle P@5 |
+| --- | --- | --- | --- | --- | --- |
+| TF-IDF | 25 | 0.296000 | 0.933333 | 1.000000 | 0.304000 |
+| BM25 | 25 | 0.264000 | 0.926667 | 1.000000 | 0.304000 |
+
+Both systems place a relevant passage first for 22 of the 25 questions, and within the first three for every question. TF-IDF scores slightly higher on this particular reference set; the small, constructed sample does not establish a general ranking advantage.
+
 The measured system comparison is in [results.csv](results.csv); [per_query.csv](per_query.csv) explains each question, and [rankings.csv](rankings.csv) retains all returned passage identifiers and scores. These files are produced by the command above, rather than entered by hand.
 
 ## Interpretation and limits
 
 Questions were constructed from this small collection, not sampled from real student usage or unseen documents. Results describe performance against these provisional references only. Team members still need to review the labels before treating the pilot as a manually judged evaluation.
 
-Most questions have one relevant passage, so their maximum possible P@5 is 0.2. Three technical-elective questions have ten answer-bearing passages because the corpus repeats the same catalog rules across focus-area records. Those repeated hits are not independent sources. No deduplication is applied, matching the app. Report the ceiling alongside P@5 and interpret both P@5 and MRR within this limited corpus.
+Twenty-one questions have one relevant passage, so their maximum possible P@5 is 0.2. One question has two relevant passages, and three technical-elective questions have ten answer-bearing passages because the corpus repeats the same catalog rules across focus-area records. The resulting mean ceiling is 0.304. Those repeated hits are not independent sources. No deduplication is applied, matching the app. Report the ceiling alongside P@5 and interpret both P@5 and MRR within this limited corpus.
 
 The strict relevance criteria require the requested facts to be present in the returned passage; a split that separates conditions or exceptions can therefore reduce scores. Search results are evidence passages, not generated answers or a substitute for checking the official catalog. These results do not establish general superiority of either ranker.
 
