@@ -1,0 +1,16 @@
+{
+  "protocol_version": "source-reference-v1",
+  "systems": ["tfidf", "bm25"],
+  "precision_cutoff": 5,
+  "ranking_depth": "full",
+  "retrieval_code_commit": "f7e683b91fd685fbb0527281479fbf1404379466",
+  "judgment_status": "provisional source-reference labels",
+  "human_review_status": "pending team review",
+  "question_split": "eval",
+  "preprocessing": "Production preProcessDoc: clean whitespace and split into consecutive chunks of at most 150 words.",
+  "parameters": "Use unchanged application defaults for TfidfVectorizer and bm25s.BM25; exact installed versions and instantiated parameters are recorded in manifest.json.",
+  "tie_policy": "Keep each production ranker's native ordering; do not rerank ties.",
+  "query_policy": "Use the frozen questions verbatim for both systems; no parameter tuning or question editing after inspecting scores.",
+  "judgment_policy": "Every query-passage pair must have an explicit relevance and support label; missing judgments are errors, not nonrelevant labels.",
+  "mrr_policy": "Request the full corpus depth and compute reciprocal rank over all returned positive-score results; if no relevant result is returned, reciprocal rank is zero."
+}

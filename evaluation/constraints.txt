@@ -1,0 +1,5 @@
+# Numerical/ranking dependency versions used for the published reference run.
+scikit-learn==1.9.1
+bm25s==0.3.17
+numpy==2.5.5
+scipy==1.18.1
